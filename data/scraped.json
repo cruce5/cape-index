@@ -48,7 +48,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Paramount Pictures"
     },
-    "scraped_at": "2026-11-23T16:01:22.305Z"
+    "scraped_at": "2026-11-30T16:01:27.888Z"
   },
   "the-incredible-hulk-2008": {
     "title": "The Incredible Hulk",
@@ -99,7 +99,7 @@
       "genres": "Action &middot; Sci-Fi",
       "distributor": "Universal Pictures"
     },
-    "scraped_at": "2026-11-23T16:01:28.423Z"
+    "scraped_at": "2026-11-30T16:01:35.509Z"
   },
   "iron-man-2-2010": {
     "title": "Iron Man 2",
@@ -150,7 +150,7 @@
       "genres": "Action &middot; Sci-Fi",
       "distributor": "Paramount Pictures"
     },
-    "scraped_at": "2026-11-23T16:01:47.170Z"
+    "scraped_at": "2026-11-30T16:01:53.906Z"
   },
   "thor-2011": {
     "title": "Thor",
@@ -201,7 +201,7 @@
       "genres": "Action &middot; Fantasy",
       "distributor": "Paramount Pictures"
     },
-    "scraped_at": "2026-11-23T16:01:54.553Z"
+    "scraped_at": "2026-11-30T16:02:00.580Z"
   },
   "captain-america-the-first-avenger-2011": {
     "title": "Captain America: The First Avenger",
@@ -242,7 +242,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Paramount Pictures"
     },
-    "scraped_at": "2026-11-23T16:02:06.874Z"
+    "scraped_at": "2026-11-30T16:02:12.294Z"
   },
   "the-avengers-2012": {
     "title": "The Avengers",
@@ -287,13 +287,13 @@
       "worldwide": 1520538536,
       "opening_weekend_domestic": 207438708,
       "budget": 220000000,
-      "earliest_release_date": "Wed Apr 25, 2012 (EMEA, APAC)",
+      "earliest_release_date": "Wed Apr 25, 2012 (APAC, EMEA)",
       "mpaa": null,
       "running_time_minutes": 143,
       "genres": "Action &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:02:17.747Z"
+    "scraped_at": "2026-11-30T16:02:23.532Z"
   },
   "iron-man-3-2013": {
     "title": "Iron Man 3",
@@ -338,13 +338,13 @@
       "worldwide": 1215577205,
       "opening_weekend_domestic": 174144585,
       "budget": 200000000,
-      "earliest_release_date": "Wed Apr 24, 2013 (EMEA, APAC)",
+      "earliest_release_date": "Wed Apr 24, 2013 (APAC, EMEA)",
       "mpaa": null,
       "running_time_minutes": 130,
       "genres": "Action &middot; Adventure",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:02:36.802Z"
+    "scraped_at": "2026-11-30T16:02:43.725Z"
   },
   "man-of-steel-2013": {
     "title": "Man of Steel",
@@ -395,7 +395,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:02:44.302Z"
+    "scraped_at": "2026-11-30T16:02:50.256Z"
   },
   "thor-the-dark-world-2013": {
     "title": "Thor: The Dark World",
@@ -420,13 +420,13 @@
       "worldwide": 644783140,
       "opening_weekend_domestic": 85737841,
       "budget": 170000000,
-      "earliest_release_date": "Wed Oct 30, 2013 (APAC, EMEA)",
+      "earliest_release_date": "Wed Oct 30, 2013 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 112,
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:02:56.334Z"
+    "scraped_at": "2026-11-30T16:03:02.429Z"
   },
   "captain-america-the-winter-soldier-2014": {
     "title": "Captain America: The Winter Soldier",
@@ -451,13 +451,13 @@
       "worldwide": 714421503,
       "opening_weekend_domestic": 95023721,
       "budget": 170000000,
-      "earliest_release_date": "Wed Mar 26, 2014 (APAC, EMEA)",
+      "earliest_release_date": "Wed Mar 26, 2014 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 136,
       "genres": "Action &middot; Adventure &middot; Sci-Fi &middot; Thriller",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:03:04.376Z"
+    "scraped_at": "2026-11-30T16:03:09.019Z"
   },
   "guardians-of-the-galaxy-2014": {
     "title": "Guardians of the Galaxy",
@@ -505,10 +505,10 @@
       "earliest_release_date": "Wed Jul 30, 2014 (Iceland)",
       "mpaa": null,
       "running_time_minutes": 121,
-      "genres": "Action &middot; Adventure &middot; Comedy &middot; Sci-Fi",
+      "genres": "Action &middot; Adventure &middot; Comedy &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:03:25.801Z"
+    "scraped_at": "2026-11-30T16:03:28.212Z"
   },
   "avengers-age-of-ultron-2015": {
     "title": "Avengers: Age of Ultron",
@@ -539,7 +539,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:03:32.440Z"
+    "scraped_at": "2026-11-30T16:03:33.697Z"
   },
   "ant-man-2015": {
     "title": "Ant-Man",
@@ -580,7 +580,7 @@
       "genres": "Action &middot; Comedy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:03:38.888Z"
+    "scraped_at": "2026-11-30T16:03:41.143Z"
   },
   "batman-v-superman-dawn-of-justice-2016": {
     "title": "Batman v Superman: Dawn of Justice",
@@ -605,13 +605,13 @@
       "worldwide": 874362803,
       "opening_weekend_domestic": 166007347,
       "budget": 250000000,
-      "earliest_release_date": "Wed Mar 23, 2016 (APAC, EMEA)",
+      "earliest_release_date": "Wed Mar 23, 2016 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 151,
       "genres": "Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:03:51.534Z"
+    "scraped_at": "2026-11-30T16:03:51.942Z"
   },
   "captain-america-civil-war-2016": {
     "title": "Captain America: Civil War",
@@ -642,7 +642,7 @@
       "genres": "Action &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:03:56.271Z"
+    "scraped_at": "2026-11-30T16:03:59.228Z"
   },
   "suicide-squad-2016": {
     "title": "Suicide Squad",
@@ -678,7 +678,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:04:05.988Z"
+    "scraped_at": "2026-11-30T16:04:12.361Z"
   },
   "doctor-strange-2016": {
     "title": "Doctor Strange",
@@ -724,7 +724,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:04:11.036Z"
+    "scraped_at": "2026-11-30T16:04:17.735Z"
   },
   "guardians-of-the-galaxy-vol-2-2017": {
     "title": "Guardians of the Galaxy Vol. 2",
@@ -765,7 +765,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:04:23.302Z"
+    "scraped_at": "2026-11-30T16:04:29.078Z"
   },
   "wonder-woman-2017": {
     "title": "Wonder Woman",
@@ -806,7 +806,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi &middot; War",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:04:28.297Z"
+    "scraped_at": "2026-11-30T16:04:36.461Z"
   },
   "spider-man-homecoming-2017": {
     "title": "Spider-Man: Homecoming",
@@ -837,7 +837,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:04:34.594Z"
+    "scraped_at": "2026-11-30T16:04:42.115Z"
   },
   "thor-ragnarok-2017": {
     "title": "Thor: Ragnarok",
@@ -868,7 +868,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:04:42.076Z"
+    "scraped_at": "2026-11-30T16:04:48.917Z"
   },
   "justice-league-2017": {
     "title": "Justice League",
@@ -899,7 +899,7 @@
       "genres": "Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:04:47.194Z"
+    "scraped_at": "2026-11-30T16:04:56.091Z"
   },
   "black-panther-2018": {
     "title": "Black Panther",
@@ -945,7 +945,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:04:54.140Z"
+    "scraped_at": "2026-11-30T16:05:03.241Z"
   },
   "avengers-infinity-war-2018": {
     "title": "Avengers: Infinity War",
@@ -970,13 +970,13 @@
       "worldwide": 2052415039,
       "opening_weekend_domestic": 257698183,
       "budget": 350000000,
-      "earliest_release_date": "Wed Apr 25, 2018 (APAC, EMEA)",
+      "earliest_release_date": "Wed Apr 25, 2018 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 149,
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:04:59.440Z"
+    "scraped_at": "2026-11-30T16:05:09.901Z"
   },
   "ant-man-and-the-wasp-2018": {
     "title": "Ant-Man and the Wasp",
@@ -1012,7 +1012,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:05:12.040Z"
+    "scraped_at": "2026-11-30T16:05:23.804Z"
   },
   "aquaman-2018": {
     "title": "Aquaman",
@@ -1048,7 +1048,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:05:24.036Z"
+    "scraped_at": "2026-11-30T16:05:36.580Z"
   },
   "captain-marvel-2019": {
     "title": "Captain Marvel",
@@ -1089,7 +1089,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:05:31.385Z"
+    "scraped_at": "2026-11-30T16:05:42.339Z"
   },
   "shazam-2019": {
     "title": "Shazam!",
@@ -1135,7 +1135,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Fantasy",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:05:38.554Z"
+    "scraped_at": "2026-11-30T16:05:49.834Z"
   },
   "avengers-endgame-2019": {
     "title": "Avengers: Endgame",
@@ -1156,8 +1156,8 @@
     "status": "ok",
     "parsed": {
       "domestic": 898471864,
-      "international": 2044177914,
-      "worldwide": 2942661253,
+      "international": 2044259736,
+      "worldwide": 2942731600,
       "opening_weekend_domestic": 357115007,
       "budget": 356000000,
       "earliest_release_date": "Wed Apr 24, 2019 (20 areas)",
@@ -1166,7 +1166,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:05:44.645Z"
+    "scraped_at": "2026-11-30T16:05:56.682Z"
   },
   "spider-man-far-from-home-2019": {
     "title": "Spider-Man: Far From Home",
@@ -1207,7 +1207,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:05:57.923Z"
+    "scraped_at": "2026-11-30T16:06:11.008Z"
   },
   "birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn-2020": {
     "title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
@@ -1232,13 +1232,13 @@
       "worldwide": 205537933,
       "opening_weekend_domestic": 33010017,
       "budget": 84500000,
-      "earliest_release_date": "Wed Feb 5, 2020 (EMEA, APAC)",
+      "earliest_release_date": "Wed Feb 5, 2020 (APAC, EMEA)",
       "mpaa": null,
       "running_time_minutes": 109,
       "genres": "Action &middot; Comedy &middot; Crime",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:06:10.581Z"
+    "scraped_at": "2026-11-30T16:06:23.455Z"
   },
   "wonder-woman-1984-2020": {
     "title": "Wonder Woman 1984",
@@ -1268,13 +1268,13 @@
       "worldwide": 169601036,
       "opening_weekend_domestic": 16701957,
       "budget": null,
-      "earliest_release_date": "Wed Dec 16, 2020 (LATAM, EMEA)",
+      "earliest_release_date": "Wed Dec 16, 2020 (EMEA, LATAM)",
       "mpaa": null,
       "running_time_minutes": 151,
       "genres": "Action &middot; Adventure &middot; Fantasy",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:06:22.855Z"
+    "scraped_at": "2026-11-30T16:06:36.268Z"
   },
   "black-widow-2021": {
     "title": "Black Widow",
@@ -1325,7 +1325,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:06:29.144Z"
+    "scraped_at": "2026-11-30T16:06:41.654Z"
   },
   "the-suicide-squad-2021": {
     "title": "The Suicide Squad",
@@ -1376,7 +1376,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:06:34.435Z"
+    "scraped_at": "2026-11-30T16:06:49.064Z"
   },
   "shang-chi-and-the-legend-of-the-ten-rings-2021": {
     "title": "Shang-Chi and the Legend of the Ten Rings",
@@ -1401,13 +1401,13 @@
       "worldwide": 432243292,
       "opening_weekend_domestic": 75388688,
       "budget": null,
-      "earliest_release_date": "Wed Sep 1, 2021 (APAC, EMEA)",
+      "earliest_release_date": "Wed Sep 1, 2021 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 132,
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:06:40.086Z"
+    "scraped_at": "2026-11-30T16:06:54.184Z"
   },
   "eternals-2021": {
     "title": "Eternals",
@@ -1458,7 +1458,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:06:51.851Z"
+    "scraped_at": "2026-11-30T16:07:05.591Z"
   },
   "spider-man-no-way-home-2021": {
     "title": "Spider-Man: No Way Home",
@@ -1489,7 +1489,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:06:57.807Z"
+    "scraped_at": "2026-11-30T16:07:11.061Z"
   },
   "doctor-strange-in-the-multiverse-of-madness-2022": {
     "title": "Doctor Strange in the Multiverse of Madness",
@@ -1514,13 +1514,13 @@
       "worldwide": 955775804,
       "opening_weekend_domestic": 187420998,
       "budget": 414900000,
-      "earliest_release_date": "Wed May 4, 2022 (APAC, EMEA)",
+      "earliest_release_date": "Wed May 4, 2022 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 126,
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:07:14.584Z"
+    "scraped_at": "2026-11-30T16:07:29.787Z"
   },
   "thor-love-and-thunder-2022": {
     "title": "Thor: Love and Thunder",
@@ -1545,13 +1545,13 @@
       "worldwide": 760928081,
       "opening_weekend_domestic": 144165107,
       "budget": null,
-      "earliest_release_date": "Wed Jul 6, 2022 (APAC, EMEA)",
+      "earliest_release_date": "Wed Jul 6, 2022 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 118,
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Romance &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:07:19.598Z"
+    "scraped_at": "2026-11-30T16:07:36.994Z"
   },
   "black-adam-2022": {
     "title": "Black Adam",
@@ -1582,7 +1582,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:07:25.274Z"
+    "scraped_at": "2026-11-30T16:07:44.103Z"
   },
   "black-panther-wakanda-forever-2022": {
     "title": "Black Panther: Wakanda Forever",
@@ -1613,7 +1613,7 @@
       "genres": "Action &middot; Adventure &middot; Drama &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:07:31.794Z"
+    "scraped_at": "2026-11-30T16:07:49.769Z"
   },
   "ant-man-and-the-wasp-quantumania-2023": {
     "title": "Ant-Man and the Wasp: Quantumania",
@@ -1644,7 +1644,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:07:37.044Z"
+    "scraped_at": "2026-11-30T16:07:55.097Z"
   },
   "shazam-fury-of-the-gods-2023": {
     "title": "Shazam! Fury of the Gods",
@@ -1675,7 +1675,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:07:43.073Z"
+    "scraped_at": "2026-11-30T16:08:00.779Z"
   },
   "guardians-of-the-galaxy-vol-3-2023": {
     "title": "Guardians of the Galaxy Vol. 3",
@@ -1716,7 +1716,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:07:50.127Z"
+    "scraped_at": "2026-11-30T16:08:05.985Z"
   },
   "the-flash-2023": {
     "title": "The Flash",
@@ -1767,7 +1767,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:07:55.811Z"
+    "scraped_at": "2026-11-30T16:08:10.868Z"
   },
   "blue-beetle-2023": {
     "title": "Blue Beetle",
@@ -1792,13 +1792,13 @@
       "worldwide": 130788072,
       "opening_weekend_domestic": 25030225,
       "budget": null,
-      "earliest_release_date": "Wed Aug 16, 2023 (APAC, EMEA)",
+      "earliest_release_date": "Wed Aug 16, 2023 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 127,
       "genres": "Action &middot; Adventure &middot; Sci-Fi &middot; Thriller",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:08:03.057Z"
+    "scraped_at": "2026-11-30T16:08:18.157Z"
   },
   "the-marvels-2023": {
     "title": "The Marvels",
@@ -1829,7 +1829,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:08:09.232Z"
+    "scraped_at": "2026-11-30T16:08:23.356Z"
   },
   "aquaman-and-the-lost-kingdom-2023": {
     "title": "Aquaman and the Lost Kingdom",
@@ -1880,7 +1880,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:08:16.346Z"
+    "scraped_at": "2026-11-30T16:08:30.622Z"
   },
   "deadpool-wolverine-2024": {
     "title": "Deadpool & Wolverine",
@@ -1911,7 +1911,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:08:28.937Z"
+    "scraped_at": "2026-11-30T16:08:44.015Z"
   },
   "captain-america-brave-new-world-2025": {
     "title": "Captain America: Brave New World",
@@ -1942,7 +1942,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:08:54.159Z"
+    "scraped_at": "2026-11-30T16:09:03.736Z"
   },
   "joker-2019": {
     "title": "Joker",
@@ -1967,7 +1967,7 @@
       "genres": "Drama &middot; Thriller",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:09:36.701Z"
+    "scraped_at": "2026-11-30T16:09:47.556Z"
   },
   "joker-folie-deux-2024": {
     "title": "Joker: Folie à Deux",
@@ -1992,7 +1992,7 @@
       "genres": "Drama &middot; Musical &middot; Thriller",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:09:43.395Z"
+    "scraped_at": "2026-11-30T16:09:54.842Z"
   },
   "the-batman-2022": {
     "title": "The Batman",
@@ -2017,7 +2017,7 @@
       "genres": "Action &middot; Crime &middot; Mystery",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:09:48.403Z"
+    "scraped_at": "2026-11-30T16:10:00.450Z"
   },
   "batman-begins-2005": {
     "title": "Batman Begins",
@@ -2042,7 +2042,7 @@
       "genres": "Crime",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:09:55.964Z"
+    "scraped_at": "2026-11-30T16:10:07.447Z"
   },
   "the-dark-knight-2008": {
     "title": "The Dark Knight",
@@ -2067,7 +2067,7 @@
       "genres": "Crime &middot; Thriller",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:10:01.187Z"
+    "scraped_at": "2026-11-30T16:10:12.753Z"
   },
   "the-dark-knight-rises-2012": {
     "title": "The Dark Knight Rises",
@@ -2092,7 +2092,7 @@
       "genres": "Crime &middot; Thriller",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:10:08.662Z"
+    "scraped_at": "2026-11-30T16:10:17.950Z"
   },
   "thunderbolts-2025": {
     "title": "Thunderbolts*",
@@ -2117,7 +2117,7 @@
       "genres": "Action &middot; Adventure &middot; Crime &middot; Drama &middot; Fantasy &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:10:14.521Z"
+    "scraped_at": "2026-11-30T16:10:22.702Z"
   },
   "the-fantastic-four-first-steps-2025": {
     "title": "The Fantastic Four: First Steps",
@@ -2136,13 +2136,13 @@
       "worldwide": 521858728,
       "opening_weekend_domestic": 117644828,
       "budget": null,
-      "earliest_release_date": "Wed Jul 23, 2025 (EMEA, APAC)",
+      "earliest_release_date": "Wed Jul 23, 2025 (APAC, EMEA)",
       "mpaa": null,
       "running_time_minutes": 115,
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:10:19.404Z"
+    "scraped_at": "2026-11-30T16:10:28.330Z"
   },
   "spider-man-brand-new-day-2026": {
     "title": "Spider-Man: Brand New Day",
@@ -2156,9 +2156,9 @@
     "candidates": null,
     "status": "ok",
     "parsed": {
-      "domestic": 959059276,
-      "international": 1564668977,
-      "worldwide": 2523728253,
+      "domestic": 959075158,
+      "international": 1564836084,
+      "worldwide": 2523911242,
       "opening_weekend_domestic": 360091572,
       "budget": null,
       "earliest_release_date": "Wed Jul 29, 2026 (6 areas)",
@@ -2167,7 +2167,7 @@
       "genres": "Action &middot; Adventure",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:10:25.792Z"
+    "scraped_at": "2026-11-30T16:10:33.151Z"
   },
   "avengers-doomsday-2026": {
     "title": "Avengers: Doomsday",
@@ -2188,11 +2188,11 @@
       "budget": null,
       "earliest_release_date": "Fri Dec 18, 2026 (Domestic)",
       "mpaa": null,
-      "running_time_minutes": 165,
-      "genres": "Action",
+      "running_time_minutes": 150,
+      "genres": "Action &middot; Adventure &middot; Sci-Fi &middot; Thriller",
       "distributor": "Walt Disney Studios Motion Pictures"
     },
-    "scraped_at": "2026-11-23T16:10:31.486Z"
+    "scraped_at": "2026-11-30T16:10:38.987Z"
   },
   "superman-2025": {
     "title": "Superman",
@@ -2217,7 +2217,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:10:36.983Z"
+    "scraped_at": "2026-11-30T16:10:45.706Z"
   },
   "supergirl-2026": {
     "title": "Supergirl",
@@ -2242,7 +2242,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:10:43.756Z"
+    "scraped_at": "2026-11-30T16:10:51.040Z"
   },
   "clayface-2026": {
     "title": "Clayface",
@@ -2256,9 +2256,9 @@
     "candidates": null,
     "status": "ok",
     "parsed": {
-      "domestic": 66195354,
+      "domestic": 66831000,
       "international": 60000000,
-      "worldwide": 126195354,
+      "worldwide": 126831000,
       "opening_weekend_domestic": 24002731,
       "budget": null,
       "earliest_release_date": "Wed Oct 21, 2026 (EMEA, APAC)",
@@ -2267,7 +2267,7 @@
       "genres": "Horror &middot; Sci-Fi &middot; Thriller",
       "distributor": "Warner Bros."
     },
-    "scraped_at": "2026-11-23T16:10:50.741Z"
+    "scraped_at": "2026-11-30T16:10:57.190Z"
   },
   "venom-2018": {
     "title": "Venom",
@@ -2292,7 +2292,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:10:58.229Z"
+    "scraped_at": "2026-11-30T16:11:02.739Z"
   },
   "venom-let-there-be-carnage-2021": {
     "title": "Venom: Let There Be Carnage",
@@ -2317,7 +2317,7 @@
       "genres": "Action &middot; Adventure &middot; Crime &middot; Fantasy &middot; Horror &middot; Sci-Fi &middot; Thriller",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:11:02.804Z"
+    "scraped_at": "2026-11-30T16:11:08.387Z"
   },
   "morbius-2022": {
     "title": "Morbius",
@@ -2342,7 +2342,7 @@
       "genres": "Action &middot; Adventure &middot; Horror &middot; Sci-Fi &middot; Thriller",
       "distributor": "Columbia Pictures"
     },
-    "scraped_at": "2026-11-23T16:11:07.343Z"
+    "scraped_at": "2026-11-30T16:11:13.781Z"
   },
   "madame-web-2024": {
     "title": "Madame Web",
@@ -2367,7 +2367,7 @@
       "genres": "Action &middot; Thriller",
       "distributor": "Columbia Pictures"
     },
-    "scraped_at": "2026-11-23T16:11:14.491Z"
+    "scraped_at": "2026-11-30T16:11:19.926Z"
   },
   "venom-the-last-dance-2024": {
     "title": "Venom: The Last Dance",
@@ -2392,7 +2392,7 @@
       "genres": "Action &middot; Fantasy &middot; Horror &middot; Sci-Fi &middot; Thriller",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:11:21.307Z"
+    "scraped_at": "2026-11-30T16:11:25.092Z"
   },
   "kraven-the-hunter-2024": {
     "title": "Kraven the Hunter",
@@ -2417,7 +2417,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi &middot; Thriller",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:11:28.521Z"
+    "scraped_at": "2026-11-30T16:11:31.063Z"
   },
   "the-amazing-spider-man-2012": {
     "title": "The Amazing Spider-Man",
@@ -2442,7 +2442,7 @@
       "genres": "Action &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:11:35.752Z"
+    "scraped_at": "2026-11-30T16:11:37.235Z"
   },
   "the-amazing-spider-man-2-2014": {
     "title": "The Amazing Spider-Man 2",
@@ -2467,7 +2467,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:11:43.222Z"
+    "scraped_at": "2026-11-30T16:11:42.386Z"
   },
   "spider-man-2002": {
     "title": "Spider-Man",
@@ -2492,7 +2492,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:11:50.719Z"
+    "scraped_at": "2026-11-30T16:11:48.187Z"
   },
   "spider-man-2-2004": {
     "title": "Spider-Man 2",
@@ -2517,7 +2517,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:11:57.238Z"
+    "scraped_at": "2026-11-30T16:11:53.569Z"
   },
   "spider-man-3-2007": {
     "title": "Spider-Man 3",
@@ -2542,7 +2542,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:12:04.385Z"
+    "scraped_at": "2026-11-30T16:11:59.174Z"
   },
   "ghost-rider-2007": {
     "title": "Ghost Rider",
@@ -2567,7 +2567,7 @@
       "genres": "Action &middot; Fantasy &middot; Thriller",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:12:12.126Z"
+    "scraped_at": "2026-11-30T16:12:04.768Z"
   },
   "ghost-rider-spirit-of-vengeance-2012": {
     "title": "Ghost Rider: Spirit of Vengeance",
@@ -2592,7 +2592,7 @@
       "genres": "Action &middot; Fantasy &middot; Thriller",
       "distributor": "Sony Pictures Releasing"
     },
-    "scraped_at": "2026-11-23T16:12:18.802Z"
+    "scraped_at": "2026-11-30T16:12:09.851Z"
   },
   "x-men-2000": {
     "title": "X-Men",
@@ -2617,7 +2617,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:12:26.686Z"
+    "scraped_at": "2026-11-30T16:12:14.912Z"
   },
   "x2-2003": {
     "title": "X2",
@@ -2642,7 +2642,7 @@
       "genres": "Action &middot; Sci-Fi &middot; Thriller",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:12:33.000Z"
+    "scraped_at": "2026-11-30T16:12:21.230Z"
   },
   "x-men-the-last-stand-2006": {
     "title": "X-Men: The Last Stand",
@@ -2667,7 +2667,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:12:40.131Z"
+    "scraped_at": "2026-11-30T16:12:26.883Z"
   },
   "daredevil-2003": {
     "title": "Daredevil",
@@ -2692,7 +2692,7 @@
       "genres": "Action &middot; Crime &middot; Drama &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:12:45.615Z"
+    "scraped_at": "2026-11-30T16:12:33.888Z"
   },
   "elektra-2005": {
     "title": "Elektra",
@@ -2717,7 +2717,7 @@
       "genres": "Action &middot; Adventure &middot; Crime &middot; Fantasy",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:12:50.922Z"
+    "scraped_at": "2026-11-30T16:12:39.804Z"
   },
   "fantastic-four-2005-2005": {
     "title": "Fantastic Four (2005)",
@@ -2742,7 +2742,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:12:58.247Z"
+    "scraped_at": "2026-11-30T16:12:46.328Z"
   },
   "fantastic-four-rise-of-the-silver-surfer-2007": {
     "title": "Fantastic Four: Rise of the Silver Surfer",
@@ -2767,7 +2767,7 @@
       "genres": "Action &middot; Adventure &middot; Fantasy &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:06.029Z"
+    "scraped_at": "2026-11-30T16:12:53.304Z"
   },
   "x-men-origins-wolverine-2009": {
     "title": "X-Men Origins: Wolverine",
@@ -2792,7 +2792,7 @@
       "genres": "Action &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:13.818Z"
+    "scraped_at": "2026-11-30T16:13:00.978Z"
   },
   "x-men-first-class-2011": {
     "title": "X-Men: First Class",
@@ -2817,7 +2817,7 @@
       "genres": "Action &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:21.647Z"
+    "scraped_at": "2026-11-30T16:13:07.746Z"
   },
   "the-wolverine-2013": {
     "title": "The Wolverine",
@@ -2842,7 +2842,7 @@
       "genres": "Action &middot; Sci-Fi &middot; Thriller",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:27.909Z"
+    "scraped_at": "2026-11-30T16:13:13.688Z"
   },
   "x-men-days-of-future-past-2014": {
     "title": "X-Men: Days of Future Past",
@@ -2861,13 +2861,13 @@
       "worldwide": 746045700,
       "opening_weekend_domestic": 90823660,
       "budget": 200000000,
-      "earliest_release_date": "Wed May 21, 2014 (EMEA, APAC)",
+      "earliest_release_date": "Wed May 21, 2014 (APAC, EMEA)",
       "mpaa": null,
       "running_time_minutes": 132,
       "genres": "Action &middot; Adventure &middot; Sci-Fi &middot; Thriller",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:34.330Z"
+    "scraped_at": "2026-11-30T16:13:20.639Z"
   },
   "deadpool-2016": {
     "title": "Deadpool",
@@ -2892,7 +2892,7 @@
       "genres": "Action &middot; Comedy &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:39.500Z"
+    "scraped_at": "2026-11-30T16:13:26.037Z"
   },
   "x-men-apocalypse-2016": {
     "title": "X-Men: Apocalypse",
@@ -2911,13 +2911,13 @@
       "worldwide": 543934105,
       "opening_weekend_domestic": 65769562,
       "budget": 178000000,
-      "earliest_release_date": "Wed May 18, 2016 (APAC, EMEA)",
+      "earliest_release_date": "Wed May 18, 2016 (EMEA, APAC)",
       "mpaa": null,
       "running_time_minutes": 144,
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:47.001Z"
+    "scraped_at": "2026-11-30T16:13:33.213Z"
   },
   "logan-2017": {
     "title": "Logan",
@@ -2942,7 +2942,7 @@
       "genres": "Action &middot; Drama &middot; Sci-Fi &middot; Thriller",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:52.992Z"
+    "scraped_at": "2026-11-30T16:13:38.175Z"
   },
   "deadpool-2-2018": {
     "title": "Deadpool 2",
@@ -2967,7 +2967,7 @@
       "genres": "Action &middot; Adventure &middot; Comedy &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:13:57.719Z"
+    "scraped_at": "2026-11-30T16:13:42.897Z"
   },
   "x-men-dark-phoenix-2019": {
     "title": "X-Men: Dark Phoenix",
@@ -2992,7 +2992,7 @@
       "genres": "Action &middot; Adventure &middot; Sci-Fi",
       "distributor": "20th Century Fox"
     },
-    "scraped_at": "2026-11-23T16:14:02.398Z"
+    "scraped_at": "2026-11-30T16:13:50.256Z"
   },
   "the-new-mutants-2020": {
     "title": "The New Mutants",
@@ -3017,6 +3017,6 @@
       "genres": "Action &middot; Horror &middot; Mystery &middot; Sci-Fi",
       "distributor": "20th Century Studios"
     },
-    "scraped_at": "2026-11-23T16:14:08.487Z"
+    "scraped_at": "2026-11-30T16:13:56.673Z"
   }
 }
