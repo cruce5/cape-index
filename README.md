@@ -1,8 +1,7 @@
 # The Cape Index
 
-Every live-action Marvel or DC superhero film since 2000 that belongs to a
-multi-film franchise, its box office from Box Office Mojo, and a dark-first single-file HTML
-visualization of the lot.
+Every live-action Marvel and DC franchise film since 2000, and what each made: box office from
+Box Office Mojo, in a dark-first single-file HTML visualization.
 
 **Live:** https://capeindex.com
 

@@ -37,6 +37,14 @@
       {
         "actor": "Ian McKellen",
         "character": "Erik Lehnsherr / Magneto"
+      },
+      {
+        "actor": "Famke Janssen",
+        "character": "Jean Grey"
+      },
+      {
+        "actor": "James Marsden",
+        "character": "Scott Summers / Cyclops"
       }
     ],
     "Doctor Strange": [
@@ -141,6 +149,10 @@
       {
         "actor": "Bradley Cooper",
         "character": "Rocket"
+      },
+      {
+        "actor": "Idris Elba",
+        "character": "Heimdall"
       }
     ],
     "Batman v Superman: Dawn of Justice": [
@@ -175,6 +187,14 @@
       {
         "actor": "Mike Waters",
         "character": "Fred Dukes / Blob"
+      },
+      {
+        "actor": "Stefan Kapičić",
+        "character": "Piotr Rasputin / Colossus"
+      },
+      {
+        "actor": "Aaron W. Reed",
+        "character": "Cain Marko / Juggernaut"
       }
     ],
     "Spider-Man: No Way Home": [
@@ -185,6 +205,14 @@
       {
         "actor": "Rhys Ifans",
         "character": "Curt Connors / Lizard"
+      },
+      {
+        "actor": "Tom Hardy",
+        "character": "Eddie Brock / Venom"
+      },
+      {
+        "actor": "Charlie Cox",
+        "character": "Matt Murdock / Daredevil"
       }
     ],
     "X-Men: The Last Stand": [
@@ -327,8 +355,78 @@
       {
         "actor": "Shioli Kutsuna",
         "character": "Yukio"
+      },
+      {
+        "actor": "Lewis Tan",
+        "character": "Shatterstar"
+      }
+    ],
+    "Avengers: Infinity War": [
+      {
+        "actor": "Letitia Wright",
+        "character": "Shuri"
+      }
+    ],
+    "Iron Man 3": [
+      {
+        "actor": "Mark Ruffalo",
+        "character": "Bruce Banner / Hulk"
+      }
+    ],
+    "Ant-Man": [
+      {
+        "actor": "Chris Evans",
+        "character": "Steve Rogers / Captain America"
+      }
+    ],
+    "Black Panther": [
+      {
+        "actor": "Sebastian Stan",
+        "character": "Bucky Barnes / Winter Soldier"
+      }
+    ],
+    "Captain America: Brave New World": [
+      {
+        "actor": "Sebastian Stan",
+        "character": "Bucky Barnes / Winter Soldier"
+      }
+    ],
+    "Ant-Man and the Wasp: Quantumania": [
+      {
+        "actor": "Tom Hiddleston",
+        "character": "Loki"
+      }
+    ],
+    "The Marvels": [
+      {
+        "actor": "Kelsey Grammer",
+        "character": "Hank McCoy / Beast"
+      },
+      {
+        "actor": "Tessa Thompson",
+        "character": "Valkyrie"
+      }
+    ],
+    "The Flash": [
+      {
+        "actor": "Gal Gadot",
+        "character": "Diana Prince / Wonder Woman"
+      },
+      {
+        "actor": "Jason Momoa",
+        "character": "Arthur Curry / Aquaman"
+      }
+    ],
+    "Black Adam": [
+      {
+        "actor": "Henry Cavill",
+        "character": "Clark Kent / Superman"
+      },
+      {
+        "actor": "Viola Davis",
+        "character": "Amanda Waller"
       }
     ]
   },
-  "speaking_rule": "2026-09-08 (round 2): a cameo counts if the character speaks or slays a bunch. Wolverine in Apocalypse counts (rampage). Rows here restore roles the parser drops on phrasing (Wikipedia says cameo, mid-credits scene, uncredited, brief appearance) that the reader would see. Also patches specific CANON gaps (Kraglin Obfonteri to Kraglin) that dropped a match."
+  "speaking_rule": "2026-09-08 (round 2): a cameo counts if the character speaks or slays a bunch. Wolverine in Apocalypse counts (rampage). Rows here restore roles the parser drops on phrasing (Wikipedia says cameo, mid-credits scene, uncredited, brief appearance) that the reader would see. Also patches specific CANON gaps (Kraglin Obfonteri to Kraglin) that dropped a match. 2026-12-14: the launch audit applied the same rule to the films it had skipped: four credits the parser missed in main cast lists (Shuri, Shatterstar, Colossus, Juggernaut) and sixteen speaking cameos Wikipedia lists as uncredited or post-credits. Bucky in Ant-Man is left out (no lines), and so is Bucky in The First Avenger (not yet the Winter Soldier)."
 }

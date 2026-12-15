@@ -105,7 +105,7 @@ const CLAIMS = [
     also: () => (topChar.n === "Spider-Man") || `top character is ${topChar.n}, not Spider-Man` },
   { name: "single-appearance characters (~130)", grab: /there are ~?([0-9]+) of them/i, want: String(singleAppear) },
   { name: "footprint range (§11 note)", grab: /small integers \(([0-9]+)&ndash;([0-9]+)\)/, want: String(minFootprint), want2: String(maxFootprint) },
-  { name: "Marvel-to-DC ratio supports 'nearly three to one'", also: () => (ratio >= 2.4 && ratio < 3.4) || `ratio is ${ratio.toFixed(2)}x, re-word §01` },
+  { name: "Marvel-to-DC ratio supports 'nearly three to one'", also: () => (ratio >= 2.6 && ratio < 3.0) || `ratio is ${ratio.toFixed(2)}x, re-word §01` },
   // --- added after the 2026-09-08 eight-lane audit: the static prose is the no-JS fallback and
   // what an editor reads, so it is held to the same numbers the generators produce at runtime
   { name: "§04 dek names every post-2022 $1B film", grab: /and only (.+?) ha(?:s|ve) cleared the line since/, want: emList(late1B) },
