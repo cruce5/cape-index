@@ -1,6 +1,6 @@
 # Reconciliation — legacy sheet vs Box Office Mojo
 
-_Generated 2026-12-14. Source of truth: Box Office Mojo (boxofficemojo.com) title pages._
+_Generated 2026-12-15. Source of truth: Box Office Mojo (boxofficemojo.com) title pages._
 
 ## Summary
 
@@ -92,7 +92,7 @@ Iron Man · The Incredible Hulk · Iron Man 2 · Thor · Captain America: The Fi
 | The Fantastic Four: First Steps | MCU | 2025-07-25 | $274,286,610 | $247,572,118 | $521,858,728 | yes |
 | Supergirl | DCU | 2026-06-26 | $72,366,532 | $54,100,000 | $126,466,532 | yes |
 | Spider-Man: Brand New Day | MCU | 2026-07-31 | $967,333,936 | $1,572,580,865 | $2,539,914,801 | yes |
-| Clayface | DCU | 2026-09-11 | $67,655,308 | $70,400,000 | $138,055,308 | yes |
+| Clayface | DCU | 2026-10-23 | $67,655,308 | $70,400,000 | $138,055,308 | **still in release** |
 
 ## Held out (no worldwide gross on Box Office Mojo)
 

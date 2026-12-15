@@ -137,6 +137,10 @@ writeFileSync(
     "/fonts/*",
     "  Cache-Control: public, max-age=31536000, immutable",
     "",
+    // the hero portraits (1.25MB) were revalidated on every visit to that tab
+    "/reconcilers/*",
+    "  Cache-Control: public, max-age=604800",
+    "",
     // Payload's audit: robots and sitemap shouldn't revalidate on every hit; an hour is polite
     "/robots.txt",
     "  Cache-Control: public, max-age=3600",

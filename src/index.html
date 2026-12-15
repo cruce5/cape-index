@@ -430,6 +430,7 @@
   .legend .lg-shape { font-size: 13px; line-height: 1; }
   .legend .lg-notes { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; color: var(--ink-muted); }
   .legend span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .legend .lg-notes, .legend .lg-notes span { white-space: normal; min-width: 0; }
   .legend i { width: 11px; height: 11px; border-radius: 3px; background: var(--c); display: inline-block; }
   .legend i.hollow { background: color-mix(in srgb, var(--c) 34%, transparent); border: 1px solid var(--c); }
 
@@ -501,7 +502,8 @@
   @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --spot-glow: rgba(20, 22, 28, 0.4); } }
   :root[data-theme="light"] { --spot-glow: rgba(20, 22, 28, 0.4); }
 
-  .spot-flag { appearance: none; border: 0; background: transparent; padding: 0 2px; margin: 0 -2px; font: inherit; line-height: 1; cursor: pointer; border-radius: 5px; transition: transform 120ms; }
+  .spot-flag { appearance: none; border: 0; background: transparent; padding: 0 2px; margin: 0 -2px; font: inherit; line-height: 1; cursor: pointer; border-radius: 5px; transition: transform 120ms; position: relative; }
+  .spot-flag::after { content: ""; position: absolute; left: -12px; right: -4px; top: -15px; bottom: -15px; }
   .spot-flag:hover { transform: rotate(-8deg) scale(1.12); }
   .spot-flag:focus-visible { outline: 2px solid var(--dceu); outline-offset: 2px; }
 
@@ -791,7 +793,10 @@
       box-shadow: 5px 0 6px -5px rgba(0, 0, 0, 0.5);
     }
     #table-full table.data th:first-child { width: 118px; min-width: 118px; }
-    #table-full table.data td.name { white-space: nowrap; }
+    /* the ledger's names wrap to two lines here: clipped to one, three Captain America films read alike */
+    #table-full table.data td:first-child { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.25; }
+    #table-full table.data td:first-child .lt { display: inline; }
+    #table-full table.data th.name, #table-full table.data td.name { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.25; }
     table.data .uchip { margin-right: 5px; }
   }
 </style>
@@ -804,7 +809,7 @@
 <div class="spot-palette" id="spot-palette" role="dialog" aria-modal="true" aria-label="Spotlight" hidden>
   <div class="spot-field">
     <span class="spot-ico" aria-hidden="true">&#9906;</span>
-    <input type="text" id="spot-input" placeholder="Spotlight a film or character&hellip;" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="spot-results" aria-autocomplete="list">
+    <input type="text" id="spot-input" placeholder="Spotlight a film or character&hellip;" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" role="combobox" aria-label="Spotlight a film or character" aria-expanded="false" aria-controls="spot-results" aria-autocomplete="list">
   </div>
   <ul class="spot-results" id="spot-results" role="listbox" aria-label="Matches"></ul>
   <div class="spot-hint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> spotlight</span><span><kbd>esc</kbd> close</span></div>
@@ -927,7 +932,7 @@
         <div class="card-head">
           <div>
             <h4 class="card-title">Spread of worldwide grosses, by universe</h4>
-            <div class="card-note" id="n-box">Box spans the 25th&ndash;75th percentile; the line is the median; dots are individual films. Marvel&rsquo;s median film out-grosses roughly seven of every ten DC films.</div>
+            <div class="card-note" id="n-box">Box spans the 25th&ndash;75th percentile; the line is the median; dots are individual films. Marvel&rsquo;s median film out-grosses roughly six of every ten DC films.</div>
           </div>
           <button class="minibtn" data-outlier aria-pressed="false">Hide &ge; $1B</button>
         </div>
@@ -1024,8 +1029,8 @@
     <div class="wrap">
       <div class="view-head">
         <span class="num">§ 05 &nbsp;/&nbsp; THE BUDGET ARMS RACE</span>
-        <h3 id="h-budget">Production budgets roughly doubled over the 2000s, then flattened near $200M</h3>
-        <p class="dek" id="d-budget">Every film&rsquo;s production budget at its release year (the dots), with a five-year rolling median (the line) and the middle 50% of budgets (the band). The rolling median doubled over the 2000s and has moved sideways since. The two biggest and the historical first film are named below, computed from the data. Flip to 2025 dollars to see how much of that is real growth.</p>
+        <h3 id="h-budget">Production budgets roughly doubled between 2001 and 2021, then levelled off near $181M</h3>
+        <p class="dek" id="d-budget">Every film&rsquo;s production budget at its release year (the dots), with a five-year rolling median (the line) and the middle 50% of budgets (the band). The rolling median roughly doubled between 2001 and 2021 and has eased a little since. The two biggest and the historical first film are named below, computed from the data. Flip to 2025 dollars to see how much of that is real growth.</p>
       </div>
       <div class="card">
         <div class="card-head">
@@ -1050,7 +1055,7 @@
     <div class="wrap">
       <div class="view-head">
         <span class="num">§ 06 &nbsp;/&nbsp; DID IT MAKE MONEY?</span>
-        <h3>A third of these films never cleared their break-even point</h3>
+        <h3 id="h-profit">A third of these films never cleared their break-even point</h3>
         <p class="dek" id="d-profit">Each film&rsquo;s worldwide gross against an estimated break-even of 2.5&times; its production budget. Profit to the right, loss to the left. <em>The Marvels</em> is the widest miss at &minus;$562M, on a budget from the studio&rsquo;s own filing where most films here carry a lower press figure; <em>Avengers: Endgame</em> the widest hit at +$2.05B. <em>Joker</em> is the widest hit per dollar spent, at nearly 20&times; its $55M budget, which is a different question and the one §12 warns about.</p>
       </div>
       <div class="card">
@@ -1064,7 +1069,7 @@
           <dt>Question</dt><dd>Which films actually cleared their break-even point, and by how much?</dd>
           <dt>Why this form</dt><dd>A diverging bar anchored at zero puts profit right, loss left, and sorts the whole slate best to worst in one read. Gross alone can&rsquo;t answer &ldquo;did it make money&rdquo;, a $400M film is a hit or a bomb depending on its budget.</dd>
           <dt>Choices here</dt><dd>Zero is break-even, estimated at <code>2.5 &times; budget</code>. Which side of the line a bar runs on already carries the outcome, so the color doesn&rsquo;t have to: films that cleared break-even are a neutral slate, and the orange is spent only on the ones that didn&rsquo;t. A green here would have sat a shade off the MCU green in the chip beside it, and half these bars would have read as &ldquo;Marvel.&rdquo; Every value label sits in one column clear of the film names. No universe chip here: it would put a categorical hue beside a neutral bar in every row, and there is no neutral that stays distinct from six hues under color blindness without simply being the ink color. The title names the film, the tooltip names the universe, and §13 has both.</dd>
-          <dt>Watch for</dt><dd>Break-even is a rule of thumb, not studio accounting, home video, streaming and TV deals aren&rsquo;t in it. Trust the ranking more than the exact dollar figure. Two marks sharpen that. A budget marked <b>&dagger;</b> is the studio&rsquo;s own filing, which runs well above the press figures most films here carry, so those bars sit further left than a like-for-like comparison would put them. A film marked <b>&Dagger;</b> streamed at home the day it opened, so its run in cinemas was capped by design.</dd>
+          <dt>Watch for</dt><dd>Break-even is a rule of thumb, not studio accounting: home video, streaming and TV deals aren&rsquo;t in it. Trust the ranking more than the exact dollar figure. Two marks sharpen that. A budget marked <b>&dagger;</b> is the studio&rsquo;s own filing, which runs well above the press figures most films here carry, so those bars sit further left than a like-for-like comparison would put them. A film marked <b>&Dagger;</b> streamed at home the day it opened, so its run in cinemas was capped by design.</dd>
         </dl></div>
       </div>
     </div>
@@ -1088,8 +1093,8 @@
           <dt>Question</dt><dd>How much of each film&rsquo;s domestic run came from its opening weekend versus everything after?</dd>
           <dt>Why this form</dt><dd>A dumbbell connects two related numbers, opening weekend and lifetime domestic, for each film, sorted by the multiplier (<code>lifetime &divide; opening</code>) so the leggy films rise to the top.</dd>
           <dt>Why a log axis</dt><dd>On a linear dollar axis the connector length would be <em>dollars added after opening</em>, not the ratio, a $260M opener that triples looks longer than a $30M opener that quadruples. A log axis makes the pixel length equal to the multiplier, which is the thing being ranked.</dd>
-          <dt>Choices here</dt><dd>&ldquo;Opening weekend&rdquo; means Friday to Sunday, so a film that opens on a Tuesday or Wednesday banks its first days outside it and its multiplier comes out inflated; four such films used to hold four of the top six places here. The five midweek openers (<b>*</b>) are counted from opening day through the first Sunday. <em>Deadpool 2</em> and <em>No Way Home</em> use their original runs, leaving out a recut and later re-releases.</dd>
-          <dt>Watch for</dt><dd>Big openings and long legs aren&rsquo;t opposites, Endgame had both. A huge multiple on a tiny platform release isn&rsquo;t the same phenomenon as a wide release with staying power. Nor is a Christmas run, where weekdays sell like weekends, which is part of why both Aquaman films top this chart, or <em>The New Mutants</em>, which opened into 2020&rsquo;s half-open cinemas.</dd>
+          <dt>Choices here</dt><dd>&ldquo;Opening weekend&rdquo; means Friday to Sunday, so a film that opens on a Tuesday or Wednesday banks its first days outside it and its multiplier comes out inflated; four such films used to hold four of the top six places here. The five midweek openers (<b>*</b>) are counted from opening day through the first Sunday. <em>Deadpool 2</em>, <em>No Way Home</em> and <em>Endgame</em> use their original runs, leaving out a recut and later re-releases.</dd>
+          <dt>Watch for</dt><dd>Big openings and long legs aren&rsquo;t opposites: <em>No Way Home</em> opened to $260M and still ran past three times that. A huge multiple on a tiny platform release isn&rsquo;t the same phenomenon as a wide release with staying power. Nor is a Christmas run, where weekdays sell like weekends, which is part of why both Aquaman films top this chart, or <em>The New Mutants</em>, which opened into 2020&rsquo;s half-open cinemas.</dd>
         </dl></div>
       </div>
     </div>
@@ -1100,7 +1105,7 @@
       <div class="view-head">
         <span class="num">§ 08 &nbsp;/&nbsp; REVIEWS &amp; REVENUE</span>
         <h3>Better-reviewed films do gross more. That still doesn&rsquo;t mean reviews sell tickets</h3>
-        <p class="dek">Better-reviewed films do make more money, and not by a little: about $9M of worldwide gross per point of critic score, and the best-reviewed quarter of the slate out-grosses the worst-reviewed quarter two and a half to one at the median. The catch is that reviews and grosses are both downstream of how big the franchise already was.</p>
+        <p class="dek">Better-reviewed films do make more money, and not by a little: about $10M of worldwide gross per point of critic score (roughly half that once the ten biggest films are set aside), and the best-reviewed quarter of the slate out-grosses the worst-reviewed quarter two and a half to one at the median. The catch is that reviews and grosses are both downstream of how big the franchise already was.</p>
       </div>
       <div class="card">
         <div class="card-head">
@@ -1196,7 +1201,7 @@
         <div class="card-head">
           <div>
             <h4 class="card-title">Codenamed characters per film</h4>
-            <div class="card-note">How many heroes and villains each film puts on screen: in release order on a wide screen, ranked on a phone. <span id="ens-top">Avengers: Endgame tops out at 34.</span></div>
+            <div class="card-note">How many heroes and villains each film puts on screen: in release order on a wide screen, ranked on a phone. <span id="ens-top">Avengers: Endgame tops out at 37.</span></div>
           </div>
           <div class="legend" id="leg-ensemble"></div>
         </div>
@@ -1211,8 +1216,8 @@
     <div class="wrap">
       <div class="view-head">
         <span class="num">§ 11 &nbsp;/&nbsp; MOST-TRAVELED</span>
-        <h3>Spider-Man has been in twelve films, more than any other character by a clear margin</h3>
-        <p class="dek" id="d-foot">Characters ranked by how many films they turn up in, from Raimi&rsquo;s trilogy and the Amazing Spider-Man pair to the MCU run. Iron Man, Professor X and Wolverine are next at ten, then four characters at nine; Batman, at eight across the Nolan, DCEU and Reeves continuities, tops DC. The long tail, 152 characters with a single appearance, is trimmed; the full list is in &ldquo;Show data&rdquo;.</p>
+        <h3 id="h-foot">Spider-Man has been in twelve films, more than any other character by a clear margin</h3>
+        <p class="dek" id="d-foot">Characters ranked by how many films they turn up in, from Raimi&rsquo;s trilogy and the Amazing Spider-Man pair to the MCU run. Iron Man, Professor X and Wolverine are next at ten, then four characters at nine; Batman, at eight across the Nolan, DCEU and Reeves continuities, tops DC. The long tail, 154 characters with a single appearance, is trimmed; the full list is in &ldquo;Show data&rdquo;.</p>
       </div>
       <div class="card">
         <div class="card-head">
@@ -1276,7 +1281,7 @@
         <div class="ap-chart" id="ap-trunc"></div>
         <dl class="ap-tear">
           <dt>Tempting</dt><dd>The gap between Marvel and the rest finally &ldquo;pops.&rdquo; The chart looks decisive.</dd>
-          <dt>But</dt><dd>Bar length is the encoding. Chop the baseline and the proportions break: this chart shows Marvel around <b id="ap-trunc-fake">3.6&times;</b> DCEU; the real ratio is <b id="ap-trunc-real">1.9&times;</b>.</dd>
+          <dt>But</dt><dd>Bar length is the encoding. Chop the baseline and the proportions break: this chart shows Marvel around <b id="ap-trunc-fake">2.9&times;</b> DCEU; the real ratio is <b id="ap-trunc-real">1.9&times;</b>.</dd>
           <dt>Instead</dt><dd><span class="fix">Bars start at zero</span>, always. If the small differences are the point, use a dot plot. §01 does this.</dd>
         </dl>
       </div>
@@ -1392,7 +1397,7 @@
           <h4 class="card-title">Definitions</h4>
           <p style="font-size:14px;color:var(--ink-2)"><b>2025&nbsp;$</b> rescales every gross and budget by annual US inflation (CPI-U). It answers what those dollars are worth today, not how many tickets a film sold. Read it as real-terms scale, not an admissions count.</p>
         <p style="font-size:14px;color:var(--ink-2)"><b>Break-even</b> is estimated at <b>2.5&times; the production budget</b>, a rough proxy that folds in marketing and the theater&rsquo;s cut. Home video, streaming and licensing are not in it, so a &ldquo;loss&rdquo; here is a theatrical shortfall, not a studio write-down.</p>
-          <p style="font-size:14px;color:var(--ink-2)"><b>Still in release</b> films (marked <span class="inrelease">&#9678;</span>) carry grosses as of <span id="asof">December 2026</span> and will climb. A film counts as in release for 90 days after it opens. The rule, applied everywhere: they are <b>held out of anything that needs a finished number</b> (profit, break-even, the ROI ranking, the reviews scatter, the legs chart, and the ledger&rsquo;s opening and multiplier medians) and <b>counted in anything that describes the slate as it stands</b> (totals, gross medians, the $1B and $2B clubs, the treemap). <span id="ratio-pair">Every film in the set has finished its run.</span></p>
+          <p style="font-size:14px;color:var(--ink-2)"><b>Still in release</b> films (marked <span class="inrelease">&#9673;</span>) carry grosses as of <span id="asof">December 2026</span> and will climb. A film counts as in release for 90 days after it opens. The rule, applied everywhere: they are <b>held out of anything that needs a finished number</b> (profit, break-even, the ROI ranking, the reviews scatter, the legs chart, and the ledger&rsquo;s opening and multiplier medians) and <b>counted in anything that describes the slate as it stands</b> (totals, gross medians, the $1B and $2B clubs, the treemap). <span id="ratio-pair">A film still in release is counted in those totals and left out of §06.</span></p>
         </div>
       </div>
       <div class="card" style="margin-top:20px">
@@ -1427,7 +1432,7 @@
       </div>
 
       <details class="card">
-        <summary class="card-title">Every follow-up, in order<span class="cnt"><span class="sr-only">, </span>127 asks</span></summary>
+        <summary class="card-title">Every follow-up, in order<span class="cnt"><span class="sr-only">, </span>130 asks</span></summary>
         <ol class="asks">
           <li><b>&ldquo;Red Hulk&rsquo;s been in four movies? No way, bud.&rdquo;</b> Rebuilt how a character is identified across films.</li>
           <li>Show which films a character appears in, from the hover card itself.</li>
@@ -1501,7 +1506,7 @@
           <li><b>&ldquo;Lots of different fonts going around here. Are we abiding by best practice?&rdquo;</b> Two holes: seventy chart labels with no fallback font, and twenty-one English sentences set in monospace. Words are Sans and figures are Mono now.</li>
           <li><b>&ldquo;How do we feel about the spacing and sizing on the Back / Next pair?&rdquo;</b> The arrow was the last word of the title, so on a longer tab name it wrapped to its own line. It&rsquo;s its own grid cell now.</li>
           <li><b>&ldquo;Final brand audit. Eight skeptical personas, in parallel.&rdquo;</b> The worst of it was in the copy, not the code.</li>
-          <li><b>§08 had its finding backwards.</b> The headline said reviews barely move with box office. Recomputed: r&nbsp;=&nbsp;0.48, about $9M of gross per point of critic score. It was never about size; it&rsquo;s about direction.</li>
+          <li><b>§08 had its finding backwards.</b> The headline said reviews barely move with box office. Recomputed: r was about 0.48 then, some $9M of gross per point of critic score. It was never about size; it&rsquo;s about direction.</li>
           <li><b>§01 led with four averages on the most skewed slate on the page.</b> The average completed DC film cleared break-even by $82M. The median clears it by <b>$1M</b>.</li>
           <li><b>The palette claim was writing a check the repo couldn&rsquo;t cash.</b> The site said the colors were checked by a script; no such script existed. It does now, it gates the build, and its first run failed on 22 counts.</li>
           <li><b>The roster was missing two dozen characters.</b> They were listed as mononyms while Wikipedia credits them in full, so Drax, Yondu and Ronan were absent from all five Guardians films. 223 became 247.</li>
@@ -1555,8 +1560,11 @@
           <li><b>&ldquo;What is this popup with a magnifying-glass thing and an x? It loads by default and won&rsquo;t close.&rdquo;</b> The Spotlight chip. Its base rule set <span class="mono">display: inline-flex</span>, which beats the browser&rsquo;s own <span class="mono">[hidden]</span> rule, so the <span class="mono">hidden</span> attribute did nothing. A first pass only relabeled it, because I checked the property instead of the computed display.</li>
           <li><b>&ldquo;I wonder if the Reconcilers should be their own website now?&rdquo;</b> They should: anyone sent to the tool had to get past Marvel versus DC first. The team moved to <a href="https://reconcilers.billyost.com/" target="_blank" rel="noopener">their own site</a> and <a href="https://github.com/cruce5/reconcilers" target="_blank" rel="noopener">their own repo</a>. Building the sample episode caught one more miss: Median&rsquo;s report had broken the team&rsquo;s own no-em-dash rule nineteen times, and nobody, the Doctor included, noticed.</li>
           <li><b>&ldquo;Beacon isn&rsquo;t in the episode.&rdquo;</b> Beacon summoned Turnstile, who knows the box office trade and asks one question of every number: <i>measured the same way?</i> Three majors, seven minors. Four of &sect;07&rsquo;s top six multipliers belonged to films that opened midweek, whose first days fall outside the opening weekend. Also three wrong release dates, and five budgets pinned to the top of a range. <b>&ldquo;So Cape Index is fixed now too?&rdquo;</b> Not yet: the team never edits what it audits. <b>&ldquo;Do it.&rdquo;</b> Every correction is in one data file with its source.</li>
-          <li><b>&ldquo;We need to add another Reconciler: a hero who spots bias and unfairness.&rdquo;</b> Plumb joined and audited this page first. The hand list that admits single-name characters had let in 8 of 9 recurring cosmic heroes and 0 of 6 Wakandans. The rule is written down now and applied to everyone: a single-name character counts if they fight on screen. Thirteen joined the roster. &sect;08 had also been calling IMDb&rsquo;s raters &ldquo;the audience&rdquo;; it says IMDb now.</li>
+          <li><b>&ldquo;We need to add another Reconciler: a hero who spots bias and unfairness.&rdquo;</b> Plumb joined and audited this page first. The hand list that admits single-name characters had let in 8 of 9 recurring cosmic heroes and 0 of 6 Wakandans. The rule is written down now: a single-name character counts if they fight on screen, kept as a hand list. Thirteen joined the roster. &sect;08 had also been calling IMDb&rsquo;s raters &ldquo;the audience&rdquo;; it says IMDb now.</li>
           <li><b>&ldquo;Fix that then? Why wouldn&rsquo;t we.&rdquo;</b> Turnstile&rsquo;s last open finding: re-release money was converted to 2025 dollars at the original year&rsquo;s rate. Each later release is converted at its own year now. 32 films moved, the largest by $2.4M; no film changed rank.</li>
+          <li><b>&ldquo;With Avengers Doomsday coming out soon, I want to revisit this and ensure it&rsquo;s ready to finally socialize with r/boxoffice.&rdquo;</b> The site had been frozen for a week: Box Office Mojo redesigned its title page that morning and the scraper read 41 films of 92. It reads both layouts now, and a page that fails to parse keeps its last good figures.</li>
+          <li><b>&ldquo;A lot of the commentary is somewhat verbose.&rdquo;</b> This log lost a fifth of its words. Again.</li>
+          <li><b>&ldquo;Let&rsquo;s run it on the Cape Index and make sure we are perfect for launch!&rdquo;</b> <b>The Cape Index Countdown!</b> Sixty findings; the Doctor let forty stand and cut five criticals to two. <em>Clayface</em> had slipped six weeks and its typed date never moved, so the page called it finished mid-run; and the year chart&rsquo;s data table had read $0K in every cell since the Marvel v DC lens became the default. <b>&ldquo;Fix it all.&rdquo;</b></li>
         </ol>
       </details>
 
@@ -1616,7 +1624,7 @@
           <dd>The red/blue franchise convention is gone from the six-way view. It is back only under the <b>Marvel v DC</b> lens, where two categories leave room for it. The six-way set is checked by <code>npm run check:palette</code>, which simulates protanopia, deuteranopia and tritanopia and measures every pair in light and dark. What it establishes is a limit, not a clean bill of health: the closest pair sits at 7.0 under protanopia, legible only because every universe also carries a mark shape.</dd>
 
           <dt>The sixth color is gray on purpose</dt>
-          <dd>Once the Fox films arrived, six distinct chromatic colors was not possible. Elseworlds, the standalone films attached to no franchise engine, is drawn in gray. It sits below the chroma floor the other five clear, by design: gray <em>is</em> the &ldquo;doesn&rsquo;t belong to a machine&rdquo; signal.</dd>
+          <dd>Once the Fox films arrived, six distinct chromatic colors was not possible. Elseworlds, DC&rsquo;s films outside its shared universes, is drawn in gray. It sits below the chroma floor the other five clear, by design: gray <em>is</em> the &ldquo;doesn&rsquo;t belong to a machine&rdquo; signal.</dd>
 
           <dt>Things this site never does</dt>
           <dd>No dual-axis charts: two measures of different scale become two charts. No trend line where the data doesn&rsquo;t support one (reviews vs. gross; film size over time), because fitting one invents a relationship. No mean where a median is honest; one $2.9B film drags a mean around.</dd>
@@ -1628,7 +1636,7 @@
           <dd>People judge area badly, and long thin rectangles worst of all. It stays because it delivers the &ldquo;wall of green&rdquo; in one glance. But a clipped title reads as a mistake, so a film&rsquo;s name appears only when it fits the cell uncut; otherwise you get the gross and the tooltip.</dd>
 
           <dt>The budget line admits its weak spots</dt>
-          <dd>Years with fewer than three films in their window are left out of the line entirely rather than drawn thin, so it starts where the data can carry a median instead of where the axis starts. The band is the middle 50% of budgets, which says &ldquo;spread&rdquo; without implying a confidence interval.</dd>
+          <dd>Years with fewer than four films in their window are left out of the line entirely rather than drawn thin, so it starts where the data can carry a median instead of where the axis starts. The band is the middle 50% of budgets, which says &ldquo;spread&rdquo; without implying a confidence interval.</dd>
 
           <dt>The table is the backbone</dt>
           <dd>Every value a chart encodes with position, length or color is a plain sortable number in §13. The charts are the argument; the table is the receipts.</dd>
@@ -1691,7 +1699,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    Built by <a href="https://www.linkedin.com/in/billyost/" target="_blank" rel="noopener">🏴‍☠️ Bill Yost</a>, rebuilt from his <a href="https://public.tableau.com/app/profile/bill.yost/viz/MarvelDCBoxOffice/Welcome" target="_blank" rel="noopener">Tableau Public workbook</a>. Box office from Box Office Mojo, read <span id="foot-date">September 2026</span>. Source on <a href="https://github.com/cruce5/cape-index" target="_blank" rel="noopener">GitHub</a>. Spotted a wrong number? <a href="https://github.com/cruce5/cape-index/issues" target="_blank" rel="noopener">Open an issue</a> or <a href="mailto:hello@capeindex.com">email</a>. More things nobody asked for at <a href="https://billyost.com/" target="_blank" rel="noopener">billyost.com</a>. Not affiliated with Marvel, DC, Disney, Warner Bros. or Sony.
+    Built by <a href="https://www.linkedin.com/in/billyost/" target="_blank" rel="noopener">🏴‍☠️ Bill Yost</a>, rebuilt from his <a href="https://public.tableau.com/app/profile/bill.yost/viz/MarvelDCBoxOffice/Welcome" target="_blank" rel="noopener">Tableau Public workbook</a>. Box office from Box Office Mojo, read <span id="foot-date">December 2026</span>. Source on <a href="https://github.com/cruce5/cape-index" target="_blank" rel="noopener">GitHub</a>. Spotted a wrong number? <a href="https://github.com/cruce5/cape-index/issues" target="_blank" rel="noopener">Open an issue</a> or <a href="mailto:hello@capeindex.com">email</a>. More things nobody asked for at <a href="https://billyost.com/" target="_blank" rel="noopener">billyost.com</a>. Not affiliated with Marvel, DC, Disney, Warner Bros. or Sony.
   </div>
 </footer>
 
@@ -1737,9 +1745,20 @@
   function Num(n) { var w = num(n); return w.charAt(0).toUpperCase() + w.slice(1); }
   function word(n) { return WORDS[n] || n + " times"; }
   function yearOf(f) { return +f.date.slice(0, 4); }
+  // One rule for a year that isn't over, shared by the year chart, its table and the prose:
+  // a film from that year is still in release, or one is dated in it and hasn't opened yet.
+  function yearOpen(y) {
+    return FILMS.some(function (f) { return yearOf(f) === y && !f.final; }) ||
+      ((DB.meta && DB.meta.held_out) || []).some(function (h) { return +String(h.date).slice(0, 4) === y; });
+  }
   function plural(n, s) { return n === 1 ? s : s + "s"; }
   function groups() { return brandLens() ? BRANDS : UNI; }
-  function uLabel(k) { var g = groups(); for (var i = 0; i < g.length; i++) if (g[i].k === k) return g[i].label; return k; }
+  function uLabel(k) {
+    // a universe key asked for under the brand lens still gets its own name ("Sony", never the raw "SSU")
+    var g = groups().concat(UNI);
+    for (var i = 0; i < g.length; i++) if (g[i].k === k) return g[i].label;
+    return k;
+  }
 
   var STATE = {
     unis: { MCU: true, Fox: true, SSU: true, DCEU: true, DCU: true, Elseworlds: true },
@@ -1982,7 +2001,7 @@
       '<div class="tr"><span>Overseas</span><b>' + usd(val(f, "i")) + " (" + pct(f.pctIntl) + ')</b></div>' +
       '<div class="tr"><span>Opening weekend</span><b>' + usd(val(f, "open")) + '</b></div>' +
       '<div class="tr"><span>Budget ' + (f.budgetEst ? "(est)" : "") + '</span><b>' + usd(val(f, "budget")) + '</b></div>' +
-      '<div class="tr"><span>RT / MC / IMDb</span><b>' + (f.rt == null ? "&ndash;" : f.rt + "%") + " / " + f.mc + " / " + f.imdb + '</b></div>' +
+      '<div class="tr"><span>RT / MC / IMDb</span><b>' + (f.rt == null ? "&ndash;" : f.rt + "%") + " / " + (f.mc == null ? "&ndash;" : f.mc) + " / " + (f.imdb == null ? "&ndash;" : f.imdb) + '</b></div>' +
       flag;
   }
 
@@ -2042,7 +2061,7 @@
       return '<div><div class="k">' + k + (sub ? ' <span class="sub">&middot; ' + sub + '</span>' : '') + '</div><div class="v">' + v + "</div></div>";
     }
     // the smallprint (held-out and in-release names) is written in renderClubCopy from the data
-    document.getElementById("method-held").innerHTML =
+    document.getElementById("method-held").innerHTML = !DB.meta.held_out.length ? "" :
       "Not in the data until they open: " + DB.meta.held_out.map(function (h) { return "<b>" + esc(h.t) + "</b> (" + h.date + ", " + h.u + ")"; }).join(" · ") + ".";
     var asof = document.getElementById("asof-date");
     if (asof) asof.textContent = new Date(DB.meta.generated).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
@@ -2154,7 +2173,7 @@
     var bars = "";
     years.forEach(function (yr, i) {
       var acc = 0;
-      var partial = yr >= 2026;
+      var partial = yearOpen(yr);
       order.forEach(function (u) {
         var v = byYear[yr][u]; if (!v) return;
         var y0 = yS(acc), y1 = yS(acc + v);
@@ -2187,16 +2206,23 @@
       });
     });
     legend("leg-year", activeUnis());
-    tableToggleFill("table-year", yearTableData(byYear, years), ["Year", "MCU", "Fox", "Sony", "DCEU", "DCU", "Elseworlds", "Total"]);
+    tableToggleFill("table-year", yearTableData(byYear, years), ["Year"].concat(yearTableKeys().map(uLabel), ["Total"]));
   }
   function yearTableData(byYear, years) {
     return years.map(function (y) {
       var r = byYear[y] || {};
-      var tot = ["MCU", "Fox", "SSU", "DCEU", "DCU", "Elseworlds"].reduce(function (s, k) { return s + (r[k] || 0); }, 0);
+      var keys = yearTableKeys();
+      var tot = keys.reduce(function (s, k) { return s + (r[k] || 0); }, 0);
       // the chart draws a year with an in-release film at half opacity and says "partial"; the table must too
-      var open = FILMS.some(function (f) { return yearOf(f) === y && !f.final; });
-      return [String(y) + (open ? " (partial)" : ""), usd(r.MCU || 0), usd(r.Fox || 0), usd(r.SSU || 0), usd(r.DCEU || 0), usd(r.DCU || 0), usd(r.Elseworlds || 0), usd(tot)];
+      var open = yearOpen(y);
+      return [String(y) + (open ? " (partial)" : "")].concat(keys.map(function (k) { return usd(r[k] || 0); }), [usd(tot)]);
     });
+  }
+  // the table's columns are whatever the chart stacks: two brands under the lens, six universes without it
+  function yearTableKeys() {
+    var seen = [];
+    ["MCU", "Fox", "SSU", "DCEU", "DCU", "Elseworlds"].forEach(function (u) { var k = keyOf(u); if (seen.indexOf(k) < 0) seen.push(k); });
+    return seen;
   }
 
   /* ---------- §01 box-and-whisker ---------- */
@@ -2495,9 +2521,10 @@
     var haloR = mob ? 2.5 : 3.5;
     var placed = [];
     var nodes = af.map(function (f) {
-      var r = rS(val(f, "ww")), er = r + (val(f, "ww") >= 1e9 ? haloR : 0);
-      var pos = xOf(f.date), spread = mid, dir = 1, step = 0;
-      for (var guard = 0; guard < 600; guard++) {
+      var r = rS(val(f, "ww")), er = markReach(shapeOf(f.u), r) + (val(f, "ww") >= 1e9 ? haloR : 0);
+      var pos0 = xOf(f.date), pos = pos0, spread = mid, dir = 1, step = 0, shift = 0;
+      var half = (lim1 - lim0) / 2;
+      for (var guard = 0; guard < 4000; guard++) {
         var ok = true;
         for (var j = 0; j < placed.length; j++) {
           var p = placed[j], dp = pos - p.pos, ds = spread - p.spread;
@@ -2505,6 +2532,15 @@
         }
         if (ok) break;
         step += 1;
+        // The column at this date is full top to bottom (a phone is 232 units tall): searching on
+        // only re-tries the clamped edge and the film lands on top of a neighbour. Step sideways a
+        // little instead, alternating later and earlier, and search that column from the middle.
+        if (step * step0 > half + step0) {
+          shift += 1;
+          pos = Math.min(W - m.r - er, Math.max(m.l + er, pos0 + (shift % 2 ? 1 : -1) * Math.ceil(shift / 2) * 2));
+          step = 0; spread = mid; dir = 1;
+          continue;
+        }
         spread = mid + dir * step * step0;
         dir *= -1;
         if (spread - er < lim0) spread = lim0 + er;
@@ -2528,7 +2564,11 @@
     nodes.forEach(function (n) {
       var big = val(n.f, "ww") >= 1e9;
       // data-i (but not the .beeDot hover class) so Spotlight dims and lights the ring with its bubble
-      if (big) halos += '<circle class="beeHalo" data-i="' + FILMS.indexOf(n.f) + '" cx="' + n.cx + '" cy="' + n.cy + '" r="' + (n.r + haloR) + '" fill="none" stroke="var(--note)" stroke-opacity="0.5" stroke-width="' + (mob ? 1.5 : 2) + '"/>';
+      var sh = shapeOf(n.f.u), hh = markHalf(sh, n.r) + haloR, ringA = ' class="beeHalo" data-i="' + FILMS.indexOf(n.f) + '" fill="none" stroke="var(--note)" stroke-opacity="0.5" stroke-width="' + (mob ? 1.5 : 2) + '"/>';
+      // the ring follows the mark's own outline: a circle round a square let the corners poke through
+      if (big) halos += sh === "square"
+        ? '<rect x="' + (n.cx - hh) + '" y="' + (n.cy - hh) + '" width="' + (2 * hh) + '" height="' + (2 * hh) + '" rx="3"' + ringA
+        : '<circle cx="' + n.cx + '" cy="' + n.cy + '" r="' + (markReach(sh, n.r) + haloR) + '"' + ringA;
       // the mark carries the universe SHAPE as well as its hue. Under protanopia the palette's
       // closest pair sits at 7.0 separation, which is only legal with a second channel, and
       // this was the most prominent chart that had none.
@@ -2612,7 +2652,8 @@
     wireDots(scsvg);
     wireCrosshair(scsvg, m.l, yS(0));
     var rows = af.slice().sort(function (a, b) { return val(b, "ww") - val(a, "ww"); }).map(function (f) {
-      return [f.t, uLabel(f.u), f.date, usd(val(f, "ww")), usd(val(f, "open")), (f.mult == null ? "&ndash;" : f.mult.toFixed(2) + "×")];
+      // a film still in release carries the same mark as everywhere else, and no multiplier: a first-week 1.00× is not a result
+      return [f.t + (f.final ? "" : " ◉"), uLabel(f.u), f.date, usd(val(f, "ww")), usd(val(f, "open")), (f.mult == null || !f.final ? "&ndash;" : f.mult.toFixed(2) + "×")];
     });
     fillTable("table-scatter", rows, ["Film", "Universe", "Release", "Worldwide", "Opening", "Multiplier"]);
   }
@@ -2776,12 +2817,12 @@
       return "<tr>" + cols.map(function (c) {
         var raw = c.g ? val(f, c.g) : f[c.k];
         var disp;
-        if (c.k === "t") disp = '<span class="uchip" style="background:var(' + hueVar(f.u) + ')"></span>' + esc(mob ? clip(f.t, 16) : f.t) + (f.final ? "" : ' <span class="inrelease" role="img" aria-label="still in release">◉</span>');
+        if (c.k === "t") disp = '<span class="uchip" style="background:var(' + hueVar(f.u) + ')"></span>' + (mob ? '<span class="lt" title="' + esc(f.t) + '">' + esc(f.t) + "</span>" : esc(f.t)) + (f.final ? "" : ' <span class="inrelease" role="img" aria-label="still in release">◉</span>');
         else if (c.t === "$") disp = usd(raw) + (c.k === "budget" ? (f.filed ? ' <span class="estflag" title="from a studio filing, net of rebates">filed</span>' : f.budgetEst ? ' <span class="estflag">est.</span>' : "") : "");
         else if (c.t === "p") disp = raw == null ? "&ndash;" : Math.round(raw) + "%";
         else if (c.t === "x") disp = raw == null ? "&ndash;" : raw.toFixed(2) + "×" + (c.k === "mult" && f.open1 ? ' <span class="estflag" title="opened midweek: opening counted through the first Sunday">thru Sun</span>' : c.k === "mult" && f.od ? ' <span class="estflag" title="original run, before a recut or re-release">orig. run</span>' : "");
         else if (c.t === "n") disp = raw == null ? "&ndash;" : raw;
-        else disp = esc(raw);
+        else disp = esc(c.k === "u" ? uLabel(raw) : raw);
         return c.k === "t" ? '<th scope="row" class="name">' + disp + "</th>" : "<td>" + disp + "</td>";
       }).join("") + "</tr>";
     }).join("");
@@ -2849,7 +2890,7 @@
       return "<span>" + mk + " " + (labelOf[k] || k) + "</span>";
     }).join("");
     // identity keys stay on one row; the encoding notes are a separate, quieter line
-    var notes = (withSize ? "<span>circle size = worldwide gross</span>" : "")
+    var notes = (withSize ? "<span>mark area = worldwide gross</span>" : "")
       + (withRing ? '<span><span style="display:inline-block;width:11px;height:11px;border-radius:50%;border:2px solid var(--note);vertical-align:-1px;margin-right:2px"></span>crossed $1B</span><span>height = packing only</span>' : "");
     host.innerHTML = '<span class="lg-keys">' + ks + "</span>" + (notes ? '<span class="lg-notes">' + notes + "</span>" : "");
   }
@@ -2941,14 +2982,19 @@
       "L" + (cx + d) + " " + (cy + d - t) + "L" + (cx + d - t) + " " + (cy + d) + "L" + cx + " " + (cy + t) +
       "L" + (cx - d + t) + " " + (cy + d) + "L" + (cx - d) + " " + (cy + d - t) + "L" + (cx - t) + " " + cy + "Z";
   }
+  // Every filled mark covers the area of a circle of radius r, so a square or a diamond is not
+  // read as a bigger film than a circle of the same gross (a square of half-width r is 27% larger).
+  // markHalf is the shape's half-size for that area; markReach is how far its corners extend.
+  function markHalf(s, r) { return s === "square" ? r * 0.8862 : (s === "triangle" || s === "diamond") ? r * 1.2533 : r; }
+  function markReach(s, r) { return s === "square" ? r * 1.2533 : s === "diamond" ? r * 1.2533 : s === "triangle" ? r * 1.7725 : s === "plus" || s === "x" ? r + 1 : r; }
   function uniMark(cx, cy, u, i, r, big) {
     r = r || 6;
-    var c = "var(" + hueVar(u) + ")", s = shapeOf(u);
+    var c = "var(" + hueVar(u) + ")", s = shapeOf(u), h = markHalf(s, r);
     // "big" is the $1B emphasis the beeswarm asks for: full opacity and a gold edge
     var a = ' fill="' + c + '" fill-opacity="' + (big ? "1" : "0.82") + '" stroke="' + (big ? "var(--note)" : "var(--surface)") + '" stroke-width="' + (big ? 2 : 1.5) + '" class="beeDot" data-i="' + i + '"';
-    if (s === "square") return '<rect x="' + (cx - r) + '" y="' + (cy - r) + '" width="' + (2 * r) + '" height="' + (2 * r) + '" rx="1.5"' + a + "/>";
-    if (s === "triangle") return '<path d="M' + cx + " " + (cy - r - 1) + "L" + (cx + r + 1) + " " + (cy + r) + "L" + (cx - r - 1) + " " + (cy + r) + 'Z"' + a + "/>";
-    if (s === "diamond") return '<path d="M' + cx + " " + (cy - r - 1) + "L" + (cx + r + 1) + " " + cy + "L" + cx + " " + (cy + r + 1) + "L" + (cx - r - 1) + " " + cy + 'Z"' + a + "/>";
+    if (s === "square") return '<rect x="' + (cx - h) + '" y="' + (cy - h) + '" width="' + (2 * h) + '" height="' + (2 * h) + '" rx="1.5"' + a + "/>";
+    if (s === "triangle") return '<path d="M' + cx + " " + (cy - h) + "L" + (cx + h) + " " + (cy + h) + "L" + (cx - h) + " " + (cy + h) + 'Z"' + a + "/>";
+    if (s === "diamond") return '<path d="M' + cx + " " + (cy - h) + "L" + (cx + h) + " " + cy + "L" + cx + " " + (cy + h) + "L" + (cx - h) + " " + cy + 'Z"' + a + "/>";
     if (s === "plus") return '<path d="' + plusPath(cx, cy, r + 1) + '"' + a + "/>";
     if (s === "x") return '<path d="' + xPath(cx, cy, r + 1) + '"' + a + "/>";
     return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '"' + a + "/>";
@@ -2989,10 +3035,10 @@
     var peak = span.slice().sort(function (a, b) { return b.med - a.med; })[0];
     var flat = last.med >= peak.med * 0.9;
     // flat: the rise is start to finish; peaked: start to the peak
-    var ratio = (flat ? last.med : peak.med) / first.med;
+    var ratio = peak.med / first.med;
     var rise = ratio >= 1.8 ? "roughly doubled" : "rose about " + Math.round((ratio - 1) * 100) + "%";
     h.textContent = flat
-      ? "Production budgets " + rise + " over the 2000s, then flattened near " + usd(last.med) + (real ? " in 2025 dollars" : "")
+      ? "Production budgets " + rise + " between " + first.yr + " and " + peak.yr + ", then levelled off near " + usd(last.med) + (real ? " in 2025 dollars" : "")
       : (real ? "In 2025 dollars, production budgets " : "Production budgets ") + rise + " to a " + usd(peak.med) + " peak in " + peak.yr + ", and have slipped " + Math.round((1 - last.med / peak.med) * 100) + "% since";
     // the band note is read off the windows, not typed: the sentence that said the band's top
     // edge and the median coincide since 2021 was true until the budget corrections landed in
@@ -3011,7 +3057,7 @@
     var firstFilm = af.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; })[0];
     var top2 = byB.slice(0, 2);
     d.innerHTML = "Every film&rsquo;s production budget at its release year (the dots), with a five-year rolling median (the line) and the middle 50% of budgets (the band). The rolling median went from " +
-      usd(first.med) + " in " + first.yr + " to " + (flat ? usd(peak.med) + " by " + peak.yr + " and has held there" : "a " + usd(peak.med) + " peak in " + peak.yr + " and has slipped to " + usd(last.med)) +
+      usd(first.med) + " in " + first.yr + " to " + (flat ? usd(peak.med) + " by " + peak.yr + (last.med >= peak.med * 0.98 ? " and has held there" : " and sits at " + usd(last.med) + " now") : "a " + usd(peak.med) + " peak in " + peak.yr + " and has slipped to " + usd(last.med)) +
       ", with the odd $300M&#8209;plus tentpole stretching the top of the band. The first <em>" + esc(firstFilm.t) + "</em> cost " + usd(val(firstFilm, "budget")) + " in " + yearOf(firstFilm) +
       "; the two biggest budgets on the page are <em>" + esc(top2[0].t) + "</em> at " + usd(val(top2[0], "budget")) + " and <em>" + esc(top2[1].t) + "</em> at " + usd(val(top2[1], "budget")) +
       (top2[0].filed || top2[1].filed ? " (" + (top2[0].filed && top2[1].filed ? "both studio filings" : "<em>" + esc((top2[0].filed ? top2[0] : top2[1]).t) + "</em>&rsquo;s is a studio filing") + ", which runs higher than the press figures most films carry)" : "") + ". " +
@@ -3170,7 +3216,17 @@
       });
     });
     var np = af.filter(function (f) { return profitOf(f) < 0; }).length;
-    document.getElementById("leg-profit").innerHTML = '<span class="lg-keys"><span><i style="--c:var(--pl-clear)"></i>Cleared break-even</span><span><i style="--c:var(--neg)"></i>Fell short (' + np + ')</span></span><span class="lg-notes"><span>break-even = 2.5&times; budget</span><span>&#9678; still in release, held out</span>' + (af.some(function (f) { return f.filed; }) ? '<span>† budget from a studio filing</span>' : "") + (af.some(function (f) { return f.dd; }) ? '<span>‡ streamed the same day it opened</span>' : "") + '</span>';
+    // the headline counts the films on the chart, so it follows the universe filter: with DC alone
+    // it was "A third" over a chart showing 11 of 24
+    var hp = document.getElementById("h-profit");
+    if (hp && af.length) {
+      var share = np / af.length;
+      var FR = [[0, "None"], [0.2, "A fifth"], [0.25, "A quarter"], [1 / 3, "A third"], [0.4, "Two in five"], [0.5, "Half"], [0.6, "Three in five"], [2 / 3, "Two thirds"], [0.75, "Three quarters"], [1, "All"]];
+      var best = FR.slice().sort(function (a, b) { return Math.abs(a[0] - share) - Math.abs(b[0] - share); })[0];
+      var word = (np === 0 || np === af.length) ? best[1] : (best[0] === 0 || best[0] === 1 || Math.abs(best[0] - share) > 0.04) ? Math.round(share * 100) + "%" : best[1];
+      hp.textContent = word + " of these films never cleared their break-even point";
+    }
+    document.getElementById("leg-profit").innerHTML = '<span class="lg-keys"><span><i style="--c:var(--pl-clear)"></i>Cleared break-even</span><span><i style="--c:var(--neg)"></i>Fell short (' + np + ')</span></span><span class="lg-notes"><span>break-even = 2.5&times; budget</span><span>&#9673; still in release, held out</span>' + (af.some(function (f) { return f.filed; }) ? '<span>† budget from a studio filing</span>' : "") + (af.some(function (f) { return f.dd; }) ? '<span>‡ streamed the same day it opened</span>' : "") + '</span>';
     fillTable("table-profit", af.map(function (f) {
       var p = profitOf(f);
       return [f.t + pm(f), uLabel(f.u), usd(val(f, "ww")), usd(val(f, "budget")), usd(val(f, "budget") * 2.5), (p >= 0 ? "+" : "−") + usd(Math.abs(p))];
@@ -3409,7 +3465,7 @@
   }
   function charFilmTip(c, films) {
     return '<div class="tt">' + esc(c.n) + '</div>' +
-      '<div class="tr"><span>' + (c.real ? esc(c.real) + " &nbsp;·&nbsp; " : "") + c.u + '</span></div>' +
+      '<div class="tr"><span>' + (c.real ? esc(c.real) + " &nbsp;·&nbsp; " : "") + esc(uLabel(c.u)) + '</span></div>' +
       (c.actors && c.actors.length ? '<div class="tr"><span>' + esc(c.actors.join(", ")) + '</span></div>' : "") +
       charFilmList(films || c.films);
   }
@@ -3506,7 +3562,7 @@
     legend("leg-roster", activeUnis());
     // the film list used to live only in the hover card, which a screen reader never meets
     fillTable("table-roster", activeChars().map(function (x) {
-      return [x.c.n, x.c.real || "&ndash;", x.c.u, String(x.films.length), filmTitlesInOrder(x.films), x.c.actors.join(", ")];
+      return [x.c.n, x.c.real || "&ndash;", uLabel(x.c.u), String(x.films.length), filmTitlesInOrder(x.films), x.c.actors.join(", ")];
     }), ["Character", "Real name", "Universe", "Films", "Films (release order)", "Actor(s)"]);
   }
 
@@ -3615,6 +3671,14 @@
     rows.slice(1).forEach(function (x) { var t = tiers[tiers.length - 1]; if (t && t.n === x.films.length) t.rows.push(x); else tiers.push({ n: x.films.length, rows: [x] }); });
     var names = function (rs) { var n = rs.map(function (x) { return x.c.n; }); return n.length < 2 ? n.join("") : n.slice(0, -1).join(", ") + " and " + n[n.length - 1]; };
     var t1 = tiers[0], t2 = tiers[1];
+    // the headline names whoever leads the characters on the chart, so it follows the universe filter
+    var hf = document.getElementById("h-foot");
+    if (hf) {
+      var tied = t1 && t1.n === top.films.length;
+      hf.textContent = tied
+        ? names([top].concat(t1.rows)) + " share the lead at " + num(top.films.length) + " films each"
+        : top.c.n + " has been in " + num(top.films.length) + " films, more than any other character" + (t1 && top.films.length - t1.n >= 2 ? " by a clear margin" : "");
+    }
     var dcTop = rows.filter(function (x) { return BRAND[x.c.u] === "DC"; })[0];
     var singles = CAST.characters.filter(function (c) { return c.films.length === 1; }).length;
     var lead = "Characters ranked by how many films they turn up in" + (top.c.n === "Spider-Man" ? ", from Raimi&rsquo;s trilogy and the Amazing Spider-Man pair to the MCU run" : "") + ". ";
@@ -3676,7 +3740,7 @@
     });
     legend("leg-fp", activeUnis());
     fillTable("table-footprint", activeChars().map(function (x) {
-      return [x.c.n, x.c.real || "&ndash;", x.c.u, String(x.films.length), filmTitlesInOrder(x.films), x.c.actors.join(", ")];
+      return [x.c.n, x.c.real || "&ndash;", uLabel(x.c.u), String(x.films.length), filmTitlesInOrder(x.films), x.c.actors.join(", ")];
     }), ["Character", "Real name", "Universe", "Films", "Films (release order)", "Actor(s)"]);
   }
 
@@ -3972,7 +4036,8 @@
       var tot = {};
       FILMS.forEach(function (f) { var y = yearOf(f); tot[y] = (tot[y] || 0) + val(f, "ww"); });
       var yrs = Object.keys(tot).map(Number).sort();
-      var done = yrs.filter(function (y) { return FILMS.filter(function (f) { return yearOf(f) === y; }).every(function (f) { return f.final; }); });
+      var done = yrs.filter(function (y) { return !yearOpen(y); });
+      var openYrs = yrs.filter(yearOpen);
       var peakY = done.slice().sort(function (a, b) { return tot[b] - tot[a]; })[0];
       var peak = tot[peakY];
       var recent = done.filter(function (y) { return y >= 2023; });
@@ -3980,9 +4045,11 @@
       var rMean = recent.reduce(function (a, y) { return a + tot[y]; }, 0) / recent.length;
       var frac = rMean / peak;
       var fracWord = frac < 0.28 ? "a quarter" : frac < 0.4 ? "a third" : frac < 0.6 ? "half" : "two thirds";
-      nYear.innerHTML = "Stacked by universe. 2018 and 2019 were the high-water mark, near " + usd(tot[2018]) + " and " + usd(tot[2019]) +
+      var allOn = Object.keys(STATE.unis).every(function (k) { return STATE.unis[k]; });
+      nYear.innerHTML = (allOn ? "" : "For the whole slate, whatever the filter shows: ") + "Stacked by universe. 2018 and 2019 were the high-water mark, near " + usd(tot[2018]) + " and " + usd(tot[2019]) +
         ". The 2021&ndash;22 rebound stopped around " + usd((tot[2021] + tot[2022]) / 2) + "; " + recent[0] + " onward has " +
-        (rLast < rFirst * 0.9 ? "slid from " + usd(rFirst) + " to " + usd(rLast) : "settled near " + usd(rMean)) + ", roughly " + fracWord + " of the peak.";
+        (rLast < rFirst * 0.9 ? "slid from " + usd(rFirst) + " to " + usd(rLast) : "settled near " + usd(rMean)) + ", roughly " + fracWord + " of the peak." +
+        (openYrs.length ? " " + openYrs.map(function (y) { return y + " is still open, at " + usd(tot[y]) + " so far"; }).join("; ") + "." : "");
     }
     // §02 dek: DC's ceiling and how many Marvel films sit above it
     var d2 = document.getElementById("d-treemap");
@@ -4006,7 +4073,7 @@
       // "one to seven" while the reader could see six billion-dollar films sitting above the line
       var thisYr = thisYear;
       var perYear = {};
-      var inProgress = FILMS.some(function (f) { return yearOf(f) === thisYr && !f.final; });
+      var inProgress = yearOpen(thisYr);
       FILMS.filter(function (f) { return yearOf(f) >= 2021 && f.final && !(inProgress && yearOf(f) === thisYr); }).forEach(function (f) { perYear[yearOf(f)] = (perYear[yearOf(f)] || 0) + 1; });
       var counts = Object.keys(perYear).map(function (y) { return perYear[y]; });
       // the most billion-dollar films any year since 2020 has produced, and which years beat one:
@@ -4075,7 +4142,7 @@
       var without = sum(side.films.filter(function (f) { return f.final; })) / sum(dcs.filter(function (f) { return f.final; }));
       rp.innerHTML = open.length
         ? "So " + list(open) + (open.length === 1 ? " is" : " are") + " counted in the totals and out of §06 entirely; without " + (open.length === 1 ? "it" : "them") + " the " + side.name + "-to-DC ratio reads " + without.toFixed(2) + " rather than " + withR.toFixed(2) + "."
-        : "Every film in the set has finished its run.";
+        : "No film in the set is inside its first 90 days.";
     }
     var sp = document.getElementById("smallprint");
     if (sp) {
@@ -4245,6 +4312,8 @@
       // a show/hide is a disclosure, not a toggle button: expanded plus what it controls
       b.setAttribute("aria-expanded", open ? "true" : "false");
       b.textContent = open ? "Hide data" : "Show data";
+      var al = b.getAttribute("aria-label");
+      if (al) b.setAttribute("aria-label", al.replace(/^(Show|Hide) data/, open ? "Hide data" : "Show data"));
     });
     b.removeAttribute("aria-pressed");
     b.setAttribute("aria-expanded", "false");
@@ -4485,8 +4554,25 @@
       var open = !ctl.classList.contains("open");
       ctl.classList.toggle("open", open);
       tog.setAttribute("aria-expanded", open ? "true" : "false");
+      openedAt = window.scrollY;
       updateStickyVars();
     });
+    // On a phone the open panel plus the tab strip is half the screen and it is sticky, so it rode
+    // along over the charts until tapped shut. It closes itself on a tap outside it, or once the
+    // reader has scrolled a little way on.
+    var openedAt = 0;
+    function closePanel() {
+      if (!ctl.classList.contains("open")) return;
+      ctl.classList.remove("open");
+      tog.setAttribute("aria-expanded", "false");
+      updateStickyVars();
+    }
+    document.addEventListener("pointerdown", function (e) {
+      if (isMobile() && ctl.classList.contains("open") && !ctl.contains(e.target)) closePanel();
+    }, true);
+    window.addEventListener("scroll", function () {
+      if (isMobile() && ctl.classList.contains("open") && Math.abs(window.scrollY - openedAt) > 80) closePanel();
+    }, { passive: true });
     window.addEventListener("resize", scheduleChrome);
     updateStickyVars();
     /* Desktop scroll-collapse: collapse only once the tab strip has actually anchored to the
@@ -4659,6 +4745,8 @@
     var q = spotEls.input.value;
     spotResults = spotSearch(q);
     spotSel = 0;
+    // the listbox's current option is announced through aria-activedescendant; focus stays in the input
+    if (spotResults.length) spotEls.input.setAttribute("aria-activedescendant", "spot-o-0"); else spotEls.input.removeAttribute("aria-activedescendant");
     if (!spotResults.length) {
       spotEls.results.innerHTML = '<li class="spot-empty">No film or character called &ldquo;' + esc(q) + '&rdquo;.</li>';
       return;
@@ -4666,7 +4754,7 @@
     spotEls.results.innerHTML = spotResults.map(function (it, i) {
       var swatch = it.type === "film" ? '<span class="so-key" style="background:var(' + hueVar(it.u) + ')"></span>' : '<span class="so-key" style="background:var(--ink-muted)"></span>';
       var label = esc(it.label) + (it.type === "char" && it.real ? ' <span class="so-real">' + esc(it.real) + "</span>" : "");
-      return '<li class="spot-opt ' + (it.type === "char" ? "is-char" : "") + '" role="option" data-i="' + i + '" aria-selected="' + (i === 0 ? "true" : "false") + '">' +
+      return '<li class="spot-opt ' + (it.type === "char" ? "is-char" : "") + '" role="option" id="spot-o-' + i + '" data-i="' + i + '" aria-selected="' + (i === 0 ? "true" : "false") + '">' +
         swatch + '<span class="so-label">' + label + '</span><span class="so-meta">' + esc(it.meta) + '</span><span class="so-kind">' + (it.type === "film" ? "film" : "hero") + "</span></li>";
     }).join("");
   }
@@ -4676,16 +4764,22 @@
     var opts = spotEls.results.querySelectorAll(".spot-opt");
     opts.forEach(function (o, i) { o.setAttribute("aria-selected", i === spotSel ? "true" : "false"); });
     var cur = opts[spotSel]; if (cur) cur.scrollIntoView({ block: "nearest" });
+    spotEls.input.setAttribute("aria-activedescendant", "spot-o-" + spotSel);
   }
   var spotLastFocus = null;
   function openSpot() {
     spotLastFocus = document.activeElement;
     spotEls.scrim.hidden = false; spotEls.palette.hidden = false;
     spotEls.input.value = ""; renderSpotResults();
+    spotEls.input.setAttribute("aria-expanded", "true");
     spotEls.input.focus();
   }
+  // The dialog is modal and the input is its only focusable control, so Tab stays put; without
+  // this it walked out to the page behind the scrim.
+  document.getElementById("spot-input").addEventListener("keydown", function (e) { if (e.key === "Tab") e.preventDefault(); });
   function closeSpot() {
     spotEls.scrim.hidden = true; spotEls.palette.hidden = true;
+    spotEls.input.setAttribute("aria-expanded", "false");
     if (spotLastFocus && spotLastFocus.focus) spotLastFocus.focus();
   }
   function spotIsOpen() { return !spotEls.palette.hidden; }

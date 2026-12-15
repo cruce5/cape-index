@@ -29,6 +29,14 @@ const DC = new Set(["DCEU", "DCU", "Elseworlds"]);
 const WORD = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"];
 
 // --- derived facts, computed the way the charts compute them ------------------
+// §08: least-squares fit of worldwide gross on Rotten Tomatoes score, finished films with a score
+const reviewFit = (() => {
+  const pts = web.films.filter((f) => f.final && f.rt != null);
+  const n = pts.length, mx = pts.reduce((s, f) => s + f.rt, 0) / n, my = pts.reduce((s, f) => s + f.ww, 0) / n;
+  let sxy = 0, sxx = 0, syy = 0;
+  for (const f of pts) { sxy += (f.rt - mx) * (f.ww - my); sxx += (f.rt - mx) ** 2; syy += (f.ww - my) ** 2; }
+  return { slope: sxy / sxx, r: sxy / Math.sqrt(sxx * syy), n };
+})();
 const N = F.length;
 const twoB = F.filter((f) => f.ww >= 2e9);
 const b1 = (pred) => F.filter((f) => f.ww >= 1e9 && pred(f)).length;
@@ -104,6 +112,10 @@ const CLAIMS = [
   { name: "§06 dek widest miss (static)", grab: /widest miss at &minus;\$([0-9]+)M/, want: String(Math.round(-Math.min(...F.filter((f) => f.final && f.budget).map((f) => f.ww - 2.5 * f.budget)) / 1e6)) },
   { name: "§06 dek widest hit (static)", grab: /widest hit at \+\$([0-9.]+)B/, want: (Math.max(...F.filter((f) => f.final && f.budget).map((f) => f.ww - 2.5 * f.budget)) / 1e9).toFixed(2) },
   { name: "§01 year note peaks", grab: /high-water mark, near \$([0-9.]+)B and \$([0-9.]+)B/, want: yearTotal(2018), want2: yearTotal(2019) },
+  // --- added after the 2026-12-14 audit: typed statistics and a count that had drifted unchecked
+  { name: "§08 correlation, r to two places", grab: /r&nbsp;=&nbsp;(0\.[0-9]{2}) is real but moderate/, want: reviewFit.r.toFixed(2) },
+  { name: "§08 dek slope, $M of gross per critic point", grab: /about \$([0-9]+)M of worldwide gross per point of critic score/, want: String(Math.round(reviewFit.slope / 1e6)) },
+  { name: "§11 dek single-appearance count (static)", grab: /([0-9]+) characters with a single appearance/, want: String(cast.characters.filter((c) => (c.films || []).length === 1).length) },
   { name: "§10 note roster row count", grab: /in six or more films, ([0-9]+) of them/, want: String(cast.characters.filter((c) => (c.films || []).length >= 6).length) },
   { name: "§11 dek second tier", grab: /are next at ([a-z]+), then/, want: WORD[counts[1].f],
     also: () => { const t = counts.filter((c) => c.f === counts[1].f).map((c) => c.n); const dek = (html.match(/<p class="dek" id="d-foot">([\s\S]*?)<\/p>/) || [])[1] || ""; const miss = t.filter((n) => !dek.includes(n)); return miss.length === 0 || `second tier names missing: ${miss.join(", ")}`; } },
@@ -165,9 +177,12 @@ function check() {
         const bad1 = String(got) !== String(c.want), bad2 = c.want2 !== undefined && String(m[2]) !== String(c.want2);
         if (bad1) fails.push(`${c.name}: HTML says "${got}", data says "${c.want}"`);
         if (bad2) fails.push(`${c.name}: HTML upper "${m[2]}", data says "${c.want2}"`);
+        // a value the data could not produce (a fit over films with no scores, a missing field) is
+        // never written into the page: it stays a failure for a person to read
+        const writable = (v) => !/NaN|undefined|null|Infinity/.test(String(v)) && String(v) !== "";
         // rightmost group first, so the earlier group's offsets stay valid
-        if (bad2 && m.indices[2]) fixes.push({ name: c.name, at: m.indices[2], from: m[2], to: String(c.want2) });
-        if (bad1 && m.indices[1]) fixes.push({ name: c.name, at: m.indices[1], from: m[1], to: String(c.want) });
+        if (bad2 && m.indices[2] && writable(c.want2)) fixes.push({ name: c.name, at: m.indices[2], from: m[2], to: String(c.want2) });
+        if (bad1 && m.indices[1] && writable(c.want)) fixes.push({ name: c.name, at: m.indices[1], from: m[1], to: String(c.want) });
       }
     }
     if (c.also) {

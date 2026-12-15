@@ -76,6 +76,7 @@ const FINAL_CUTOFF = new Date(Date.now() - FINAL_AFTER_DAYS * 864e5).toISOString
 
 const films = [];
 const heldOut = [];
+const dateErrors = [];
 
 // A row that appears identically on several films' pages is a series total, not any one film's
 // share: Columbia's 100th Anniversary run shows the same $6.36M on all eight Sony Spider-Man pages.
@@ -100,6 +101,12 @@ for (const [key, rec] of Object.entries(scraped)) {
   const title = CANON_TITLE[rec.title] || rec.title;
   const release_date = DATE_FIX[title]?.date || add?.release_date || legacy?.release_date || `${rec.year}-01-01`;
   const year = Number(release_date.slice(0, 4));
+  // A date typed before release goes stale when the film moves (Clayface slipped six weeks and the
+  // 90-day rule then called it finished mid-run). No film opens before its earliest release anywhere.
+  const erd = Date.parse(String(p.earliest_release_date || "").replace(/\(.*$/, "").replace(/^[A-Za-z]{3}\s+(?=[A-Za-z]{3}\s)/, "").trim() + " UTC");
+  if (Number.isFinite(erd) && Date.parse(release_date) < erd - 864e5) {
+    dateErrors.push(`${title}: release_date ${release_date} is before Box Office Mojo's earliest release (${p.earliest_release_date})`);
+  }
 
   if (p.worldwide == null) {
     heldOut.push({ title, release_date, universe, bom_url: rec.bom_url, reason: "no worldwide gross on Box Office Mojo (unreleased)" });
@@ -175,6 +182,10 @@ const out = {
   films,
 };
 
+if (dateErrors.length) {
+  console.error("release date check failed; fix data/additions.json or add a release_date_fixes entry:\n  " + dateErrors.join("\n  "));
+  process.exit(1);
+}
 writeFileSync(join(ROOT, "data/films.json"), JSON.stringify(out, null, 2) + "\n");
 console.log(`films.json: ${films.length} verified films — MCU ${byU("MCU")}, Fox ${byU("Fox")}, SSU ${byU("SSU")}, DCEU ${byU("DCEU")}, DCU ${byU("DCU")}, Elseworlds ${byU("Elseworlds")}`);
 console.log(`held out: ${heldOut.map((h) => h.title).join(", ") || "none"}`);

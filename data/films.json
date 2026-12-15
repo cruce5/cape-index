@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-14T16:32:51.021Z",
+    "generated": "2026-12-15T02:34:11.205Z",
     "currency": "USD",
     "grosses": "nominal lifetime worldwide gross from Box Office Mojo; box_office_real_2025 = CPI-U adjusted to 2025 dollars, each later release (re-release, recut) at its own year",
     "source_of_truth": "Box Office Mojo (boxofficemojo.com) title pages",
@@ -72,7 +72,7 @@
         "earliest_release_date": "Thu Jul 13, 2000 (Australia)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 53.08,
@@ -140,7 +140,7 @@
         "earliest_release_date": "Fri May 3, 2002 (18 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 50.37,
@@ -201,7 +201,7 @@
         "earliest_release_date": "Fri Feb 14, 2003 (Domestic, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 57.23,
@@ -258,7 +258,7 @@
         "earliest_release_date": "Wed Apr 30, 2003"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 52.72,
@@ -326,7 +326,7 @@
         "earliest_release_date": "Wed Jun 30, 2004 (19 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 47.58,
@@ -387,7 +387,7 @@
         "earliest_release_date": "Wed Jan 12, 2005 (Lesser Antilles)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 42.83,
@@ -493,7 +493,7 @@
         "earliest_release_date": "Wed Jun 15, 2005 (6 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 55.08,
@@ -554,7 +554,7 @@
         "earliest_release_date": "Wed Jul 6, 2005 (APAC, LATAM)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 46.38,
@@ -611,7 +611,7 @@
         "earliest_release_date": "Wed May 24, 2006"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 50.9,
@@ -668,7 +668,7 @@
         "earliest_release_date": "Wed Feb 14, 2007"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 50.63,
@@ -743,7 +743,7 @@
         "earliest_release_date": "Tue May 1, 2007 (18 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 38.09,
@@ -801,7 +801,7 @@
         "earliest_release_date": "Wed Jun 13, 2007"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 43.7,
@@ -871,7 +871,7 @@
         "earliest_release_date": "Wed Apr 30, 2008"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 54.46,
@@ -931,7 +931,7 @@
         "earliest_release_date": "Wed Jun 11, 2008"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 50.91,
@@ -1052,7 +1052,7 @@
         "earliest_release_date": "Wed Jul 16, 2008"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 53.05,
@@ -1109,7 +1109,7 @@
         "earliest_release_date": "Wed Apr 29, 2009 (28 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 48.22,
@@ -1169,7 +1169,7 @@
         "earliest_release_date": "Wed Apr 28, 2010"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 50.07,
@@ -1229,7 +1229,7 @@
         "earliest_release_date": "Thu Apr 21, 2011"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 40.29,
@@ -1285,7 +1285,7 @@
         "earliest_release_date": "Wed Jun 1, 2011"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 41.52,
@@ -1348,7 +1348,7 @@
         "earliest_release_date": "Fri Jul 22, 2011 (Domestic, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 47.67,
@@ -1405,7 +1405,7 @@
         "earliest_release_date": "Wed Feb 15, 2012"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 39.06,
@@ -1475,7 +1475,7 @@
         "earliest_release_date": "Wed Apr 25, 2012 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 41,
@@ -1532,7 +1532,7 @@
         "earliest_release_date": "Thu Jun 28, 2012 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 34.63,
@@ -1619,7 +1619,7 @@
         "earliest_release_date": "Thu Jul 19, 2012 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 41.29,
@@ -1689,7 +1689,7 @@
         "earliest_release_date": "Wed Apr 24, 2013 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 33.65,
@@ -1752,7 +1752,7 @@
         "earliest_release_date": "Wed Jun 12, 2013 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 43.43,
@@ -1809,7 +1809,7 @@
         "earliest_release_date": "Wed Jul 24, 2013"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 31.95,
@@ -1871,7 +1871,7 @@
         "earliest_release_date": "Wed Oct 30, 2013"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 32,
@@ -1936,7 +1936,7 @@
         "earliest_release_date": "Wed Mar 26, 2014 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 36.36,
@@ -2009,7 +2009,7 @@
         "earliest_release_date": "Wed Apr 16, 2014"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -2068,7 +2068,7 @@
         "earliest_release_date": "Wed May 21, 2014"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 31.35,
@@ -2144,7 +2144,7 @@
         "earliest_release_date": "Wed Jul 30, 2014 (Iceland)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 43.15,
@@ -2216,7 +2216,7 @@
         "earliest_release_date": "Wed Apr 22, 2015 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 32.67,
@@ -2277,7 +2277,7 @@
         "earliest_release_date": "Fri Jul 10, 2015"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 34.7,
@@ -2345,7 +2345,7 @@
         "earliest_release_date": "Tue Feb 9, 2016 (Taiwan)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 46.38,
@@ -2413,7 +2413,7 @@
         "earliest_release_date": "Wed Mar 23, 2016"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 37.78,
@@ -2482,7 +2482,7 @@
         "earliest_release_date": "Wed Apr 27, 2016"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 35.33,
@@ -2539,7 +2539,7 @@
         "earliest_release_date": "Wed May 18, 2016"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 28.58,
@@ -2601,7 +2601,7 @@
         "earliest_release_date": "Wed Aug 3, 2016"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 43.39,
@@ -2675,7 +2675,7 @@
         "earliest_release_date": "Tue Oct 25, 2016 (United Kingdom)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 34.32,
@@ -2742,7 +2742,7 @@
         "earliest_release_date": "Wed Mar 1, 2017"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 36.54,
@@ -2818,7 +2818,7 @@
         "earliest_release_date": "Tue Apr 25, 2017 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 45.13,
@@ -2897,7 +2897,7 @@
         "earliest_release_date": "Tue May 30, 2017"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 50.1,
@@ -2976,7 +2976,7 @@
         "earliest_release_date": "Wed Jul 5, 2017 (8 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 38.02,
@@ -3052,7 +3052,7 @@
         "earliest_release_date": "Tue Oct 24, 2017 (United Kingdom)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 36.84,
@@ -3121,7 +3121,7 @@
         "earliest_release_date": "Tue Oct 17, 2017"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -3192,7 +3192,7 @@
         "earliest_release_date": "Tue Feb 13, 2018"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 51.89,
@@ -3264,7 +3264,7 @@
         "earliest_release_date": "Wed Apr 25, 2018 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 33.07,
@@ -3338,7 +3338,7 @@
         "earliest_release_date": "Wed May 16, 2018"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 41.3,
@@ -3375,7 +3375,7 @@
         "international": 520816947,
         "worldwide": 798716643
       },
-      "budget": 162000000,
+      "budget": 130000000,
       "runtime_minutes": 118,
       "mpaa": null,
       "distributor": "Walt Disney Studios Motion Pictures",
@@ -3403,7 +3403,7 @@
         "earliest_release_date": "Wed Jul 4, 2018 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -3411,11 +3411,11 @@
         "pct_international": 65.21,
         "domestic_multiplier": 2.86,
         "opening_share_worldwide": 12.18,
-        "roi_worldwide": 3.84,
-        "breakeven_worldwide": 405000000,
-        "profit_vs_breakeven": 217674139,
+        "roi_worldwide": 4.79,
+        "breakeven_worldwide": 325000000,
+        "profit_vs_breakeven": 297674139,
         "profitable": true,
-        "budget_real_2025": 207800659
+        "budget_real_2025": 166753615
       }
     },
     {
@@ -3472,7 +3472,7 @@
         "earliest_release_date": "Wed Oct 3, 2018 (7 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 24.94,
@@ -3550,7 +3550,7 @@
         "earliest_release_date": "Fri Dec 7, 2018"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -3621,7 +3621,7 @@
         "earliest_release_date": "Wed Mar 6, 2019"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 37.73,
@@ -3699,7 +3699,7 @@
         "earliest_release_date": "Wed Apr 3, 2019"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 38.19,
@@ -3771,7 +3771,7 @@
         "earliest_release_date": "Wed Apr 24, 2019 (20 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 30.53,
@@ -3830,7 +3830,7 @@
         "earliest_release_date": "Wed Jun 5, 2019 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 26.08,
@@ -3893,7 +3893,7 @@
         "earliest_release_date": "Fri Jun 28, 2019"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 34.54,
@@ -3973,7 +3973,7 @@
         "earliest_release_date": "Wed Oct 2, 2019 (APAC, LATAM)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 31.09,
@@ -4045,7 +4045,7 @@
         "earliest_release_date": "Wed Feb 5, 2020 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 40.95,
@@ -4103,7 +4103,7 @@
         "earliest_release_date": "Wed Aug 26, 2020"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -4167,7 +4167,7 @@
         "earliest_release_date": "Wed Dec 16, 2020 (LATAM, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4231,7 +4231,7 @@
         "earliest_release_date": "Wed Jul 7, 2021 (EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4294,7 +4294,7 @@
         "earliest_release_date": "Sat May 8, 2021"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 33.08,
@@ -4356,7 +4356,7 @@
         "earliest_release_date": "Wed Sep 1, 2021"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4418,7 +4418,7 @@
         "earliest_release_date": "Thu Sep 30, 2021"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -4484,7 +4484,7 @@
         "earliest_release_date": "Wed Nov 3, 2021 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4573,7 +4573,7 @@
         "earliest_release_date": "Wed Dec 15, 2021 (14 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 42.41,
@@ -4648,7 +4648,7 @@
         "earliest_release_date": "Tue Mar 1, 2022 (South Korea)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 47.85,
@@ -4707,7 +4707,7 @@
         "earliest_release_date": "Wed Mar 30, 2022"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -4770,7 +4770,7 @@
         "earliest_release_date": "Wed May 4, 2022"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4838,7 +4838,7 @@
         "earliest_release_date": "Wed Jul 6, 2022 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4904,7 +4904,7 @@
         "earliest_release_date": "Fri Oct 14, 2022 (Iceland)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4967,7 +4967,7 @@
         "earliest_release_date": "Fri Nov 4, 2022"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 52.82,
@@ -5032,7 +5032,7 @@
         "earliest_release_date": "Wed Feb 15, 2023 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5100,7 +5100,7 @@
         "earliest_release_date": "Wed Mar 15, 2023 (APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5168,7 +5168,7 @@
         "earliest_release_date": "Thu Apr 13, 2023 (Italy)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "metrics": {
         "pct_domestic": 42.46,
@@ -5233,7 +5233,7 @@
         "earliest_release_date": "Wed Jun 14, 2023 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5296,7 +5296,7 @@
         "earliest_release_date": "Wed Aug 16, 2023"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5360,7 +5360,7 @@
         "earliest_release_date": "Wed Nov 8, 2023 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5426,7 +5426,7 @@
         "earliest_release_date": "Wed Dec 20, 2023 (9 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5484,7 +5484,7 @@
         "earliest_release_date": "Wed Feb 14, 2024 (7 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5547,7 +5547,7 @@
         "earliest_release_date": "Thu Jul 18, 2024"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5607,7 +5607,7 @@
         "earliest_release_date": "Tue Oct 1, 2024 (South Korea)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5671,7 +5671,7 @@
         "earliest_release_date": "Wed Oct 23, 2024 (APAC, China)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5730,7 +5730,7 @@
         "earliest_release_date": "Wed Dec 11, 2024"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5794,7 +5794,7 @@
         "earliest_release_date": "Wed Feb 12, 2025 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5860,7 +5860,7 @@
         "earliest_release_date": "Wed Jan 1, 2025 (Portugal)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5920,7 +5920,7 @@
         "earliest_release_date": "Wed Jul 9, 2025 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 57.25,
@@ -5979,7 +5979,7 @@
         "earliest_release_date": "Wed Jul 23, 2025 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -6037,7 +6037,7 @@
         "earliest_release_date": "Wed Jun 24, 2026"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -6094,7 +6094,7 @@
         "earliest_release_date": "Wed Jul 29, 2026"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -6111,7 +6111,7 @@
     },
     {
       "title": "Clayface",
-      "release_date": "2026-09-11",
+      "release_date": "2026-10-23",
       "universe": "DCU",
       "universe_label": "DC Universe",
       "studio_label": "DC Studios",
@@ -6125,7 +6125,7 @@
         "worldwide": 138055308,
         "opening_weekend_domestic": 24002731,
         "widest_release_theaters": null,
-        "is_final": true
+        "is_final": false
       },
       "box_office_real_2025": {
         "domestic": 67655308,
@@ -6154,7 +6154,7 @@
         "earliest_release_date": "Wed Oct 21, 2026 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {

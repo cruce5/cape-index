@@ -163,6 +163,9 @@ export function parseTitlePage(html) {
     if (erd) out.earliest_release_date ??= strip(erd[1]);
     const og = html.match(/href="(\/releasegroup\/gr\d+\/)[^"]*">Original Release</);
     if (og) out.original_release_group = og[1];
+    // a film with a single release group has no group link, but its title page carries the same
+    // "Opening Weekend (domestic)" block the group page does (a first-week film is always this case)
+    out.opening_weekend_domestic ??= parseReleaseGroupPage(html).opening_weekend_domestic;
   }
 
   // International fallback: worldwide - domestic when BOM omits the split.

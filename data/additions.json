@@ -13,7 +13,7 @@
     { "title": "Avengers: Doomsday", "release_date": "2026-12-18", "universe": "MCU", "universe_label": "Marvel Cinematic Universe", "studio_label": "Marvel Studios", "bom_id": "tt21357150" },
     { "title": "Superman", "release_date": "2025-07-11", "universe": "DCU", "universe_label": "DC Universe", "studio_label": "DC Studios", "bom_id": "tt5950044" },
     { "title": "Supergirl", "release_date": "2026-06-26", "universe": "DCU", "universe_label": "DC Universe", "studio_label": "DC Studios", "bom_id": "tt8814476" },
-    { "title": "Clayface", "release_date": "2026-09-11", "universe": "DCU", "universe_label": "DC Universe", "studio_label": "DC Studios", "bom_id": "tt34890576" },
+    { "title": "Clayface", "release_date": "2026-10-23", "universe": "DCU", "universe_label": "DC Universe", "studio_label": "DC Studios", "bom_id": "tt34890576" },
 
     { "title": "Venom", "release_date": "2018-10-05", "universe": "SSU", "universe_label": "Sony's Spider-Man Universe", "studio_label": "Sony Pictures", "bom_id": "tt1270797" },
     { "title": "Venom: Let There Be Carnage", "release_date": "2021-10-01", "universe": "SSU", "universe_label": "Sony's Spider-Man Universe", "studio_label": "Sony Pictures", "bom_id": "tt7097896" },
