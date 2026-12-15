@@ -1,6 +1,6 @@
 # Reconciliation — legacy sheet vs Box Office Mojo
 
-_Generated 2026-11-05. Source of truth: Box Office Mojo (boxofficemojo.com) title pages._
+_Generated 2026-12-14. Source of truth: Box Office Mojo (boxofficemojo.com) title pages._
 
 ## Summary
 
@@ -13,14 +13,14 @@ _Generated 2026-11-05. Source of truth: Box Office Mojo (boxofficemojo.com) titl
 | New films added (verified) | 42 |
 | Held out (unreleased on BOM) | 1 |
 | Legacy total worldwide | $38,797,637,720 |
-| Verified total worldwide | $38,956,778,880 |
-| Net change | +$159,141,160 |
+| Verified total worldwide | $38,957,211,307 |
+| Net change | +$159,573,587 |
 
 ## Material changes (≥ $1M worldwide)
 
 | Film | Domestic (sheet → BOM) | International (sheet → BOM) | Worldwide (sheet → BOM) | Δ WW | Δ % |
 |------|------------------------|----------------------------|-------------------------|------|-----|
-| Avengers: Endgame | $858,373,000 → $898,471,864 | $1,941,066,100 → $2,043,715,069 | $2,799,439,100 → $2,942,318,540 | +$142,879,440 | 5.10% |
+| Avengers: Endgame | $858,373,000 → $898,471,864 | $1,941,066,100 → $2,044,279,103 | $2,799,439,100 → $2,942,750,967 | +$143,311,867 | 5.12% |
 | Aquaman | $335,104,314 → $335,104,314 | $813,424,079 → $816,924,079 | $1,148,528,393 → $1,152,028,393 | +$3,500,000 | 0.30% |
 | Justice League | $229,024,295 → $229,024,295 | $428,902,692 → $432,302,692 | $657,926,987 → $661,326,987 | +$3,400,000 | 0.52% |
 | Suicide Squad | $325,100,054 → $325,100,054 | $421,746,840 → $424,100,000 | $746,846,894 → $749,200,054 | +$2,353,160 | 0.32% |
@@ -91,8 +91,8 @@ Iron Man · The Incredible Hulk · Iron Man 2 · Thor · Captain America: The Fi
 | Superman | DCU | 2025-07-11 | $354,223,803 | $264,500,000 | $618,723,803 | yes |
 | The Fantastic Four: First Steps | MCU | 2025-07-25 | $274,286,610 | $247,572,118 | $521,858,728 | yes |
 | Supergirl | DCU | 2026-06-26 | $72,366,532 | $54,100,000 | $126,466,532 | yes |
-| Spider-Man: Brand New Day | MCU | 2026-07-31 | $958,886,996 | $1,560,735,770 | $2,519,622,766 | **still in release** |
-| Clayface | DCU | 2026-09-11 | $47,784,703 | $42,800,000 | $90,584,703 | **still in release** |
+| Spider-Man: Brand New Day | MCU | 2026-07-31 | $967,333,936 | $1,572,580,865 | $2,539,914,801 | yes |
+| Clayface | DCU | 2026-09-11 | $67,655,308 | $70,400,000 | $138,055,308 | yes |
 
 ## Held out (no worldwide gross on Box Office Mojo)
 

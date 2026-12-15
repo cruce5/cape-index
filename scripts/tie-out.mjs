@@ -6,13 +6,23 @@
 //
 // Exits 0 if every claim ties out, 1 (with a report) if any don't. Wired into
 // `npm run build` and the weekly rebuild. Add a claim: drop another entry in CLAIMS.
-import { readFileSync } from "node:fs";
+//
+//   node scripts/tie-out.mjs --fix
+//
+// rewrites the static prose where a claim is a plain capture (a count, a number word, a generated
+// headline) and the data has moved, then checks again. The page rewrites these same sentences from
+// the data at runtime, so the static copy is the no-JS fallback; --fix keeps it in step when a new
+// film lands instead of failing the weekly deploy on "92" vs 93. Claims with no capture to rewrite
+// (has / also) still fail, and still stop the build.
+import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { ROOT } from "./lib-bom.mjs";
 
 const web = JSON.parse(readFileSync(join(ROOT, "data/web.json"), "utf8"));
 const cast = JSON.parse(readFileSync(join(ROOT, "data/web-cast.json"), "utf8"));
-const html = readFileSync(join(ROOT, "src/index.html"), "utf8");
+const SRC = join(ROOT, "src/index.html");
+let html = readFileSync(SRC, "utf8");
+const FIX = process.argv.includes("--fix");
 
 const F = web.films;
 const DC = new Set(["DCEU", "DCU", "Elseworlds"]);
@@ -29,6 +39,18 @@ const sonyB = b1((f) => f.u === "SSU");
 const sinceYr = {};
 F.filter((f) => f.ww >= 1e9).forEach((f) => { const y = +f.date.slice(0, 4); if (y >= 2020) sinceYr[y] = (sinceYr[y] || 0) + 1; });
 const maxSince2020 = Math.max(0, ...Object.values(sinceYr));
+// --- generated sentences: the same rules the page applies at runtime (renderClubCopy) --------------
+const MARVEL = new Set(["MCU", "Fox", "SSU"]);
+const num = (n) => (n < WORD.length ? WORD[n] : String(n));
+const emList = (fs) => { const n = fs.map((f) => "<em>" + f.t.replace(/&/g, "&amp;") + "</em>"); return n.length < 2 ? n.join("") : n.slice(0, -1).join(", ") + " and " + n[n.length - 1]; };
+const twoBHeadline = "Only " + num(twoB.length) + " film" + (twoB.length === 1 ? " has" : "s have") + " passed $2 billion" +
+  (twoB.every((f) => MARVEL.has(f.u)) ? (twoB.length === 1 ? ", and it is Marvel" : ", and all " + num(twoB.length) + " are Marvel") : "");
+const multiYears = Object.keys(sinceYr).filter((y) => sinceYr[y] > 1);
+const beeHeadline = maxSince2020 <= 1 ? "Since 2020, no year has produced more than one billion-dollar film"
+  : multiYears.length === 1 ? "Since 2020, only " + multiYears[0] + " has produced more than one billion-dollar film"
+  : "Since 2020, no year has produced more than " + num(maxSince2020) + " billion-dollar films";
+const late1B = F.filter((f) => +f.date.slice(0, 4) > 2022 && f.ww >= 1e9).sort((a, b) => (a.date < b.date ? -1 : 1));
+
 const intl = F.map((f) => f.pctIntl).filter((x) => x != null).sort((a, b) => a - b);
 const intlLo = Math.round(intl[0]), intlHi = Math.round(intl[intl.length - 1]);
 const topFilm = F.slice().sort((a, b) => b.ww - a.ww)[0];
@@ -55,16 +77,18 @@ const CLAIMS = [
   { name: "film count — treemap", grab: /across all ([0-9]+) films/, want: String(N) },
   { name: "film count — split pies", grab: /be ([0-9]+) pies/, want: String(N) },
   { name: "film count — roster", grab: /all ([0-9]+) films in release order/, want: String(N) },
+  { name: "film count — treemap note", grab: /A ([0-9]+)-row bar chart/, want: String(N) },
+  { name: "film count — ledger headline", grab: /fourteen columns and ([0-9]+) rows/, want: String(N) },
+  { name: "film count — method headline", grab: /One rule picks the ([0-9]+) films/, want: String(N) },
+  { name: "film count — build log", grab: /It ended at <b>([0-9]+) films across six universes/, want: String(N) },
   { name: "film count — ledger note", grab: /same ([0-9]+) films as everything/, want: String(N) },
-  { name: "$2B club is three, all Marvel",
-    grab: /([a-z]+) films have passed \$2 billion/i, want: WORD[twoB.length],
-    also: () => twoB.every((f) => f.u === "MCU") || `not all MCU: ${twoB.map((f) => f.t + "/" + f.u).join(", ")}` },
+  { name: "$2B club headline (§02)", grab: /<h3 id="h-treemap">([^<]+)<\/h3>/, want: twoBHeadline },
   { name: "MCU $1B count (§04 headline)", grab: /cleared \$1 billion ([a-z]+) times/i, want: WORD[mcuB] },
   { name: "DC $1B count (§04 headline)", grab: /DC ([a-z]+) times/i, want: WORD[dcB] },
   { name: "Fox & Sony $1B = never (§04)", also: () => (foxB === 0 && sonyB === 0) || `Fox ${foxB}, Sony ${sonyB} cleared $1B`,
     has: "Fox and Sony never" },
-  { name: "since-2020 one-$1B-a-year (§03)", also: () => maxSince2020 <= 1 || `a year since 2020 had ${maxSince2020} $1B films`,
-    has: "no year has produced more than one billion-dollar film" },
+  { name: "since-2020 $1B-films-a-year headline (§03)", grab: /<h3 id="h-bee">([^<]+)<\/h3>/, want: beeHeadline },
+  { name: "§03 dek most $1B films in a year since 2020", grab: /thin out to ([a-z]+) a year at most/, want: num(Math.max(1, maxSince2020)) },
   { name: "overseas split range (§09)", has: `${intlLo}% to ${intlHi}%` },
   { name: "top film is the $2.8B one", has: `$${(topFilm.ww / 1e9).toFixed(1)}B`, note: `${topFilm.t}` },
   { name: "Aquaman legs multiplier (§07 dek)", grab: /Aquaman<\/em> finished at ([0-9.]+)&times;/, want: mult("Aquaman") },
@@ -76,9 +100,7 @@ const CLAIMS = [
   { name: "Marvel-to-DC ratio supports 'nearly three to one'", also: () => (ratio >= 2.4 && ratio < 3.4) || `ratio is ${ratio.toFixed(2)}x, re-word §01` },
   // --- added after the 2026-09-08 eight-lane audit: the static prose is the no-JS fallback and
   // what an editor reads, so it is held to the same numbers the generators produce at runtime
-  { name: "§04 dek names every post-2022 $1B film",
-    also: () => { const late = F.filter((f) => +f.date.slice(0, 4) > 2022 && f.ww >= 1e9); const dek = (html.match(/<p class="dek" id="d-scatter">([\s\S]*?)<\/p>/) || [])[1] || "";
-      const missing = late.filter((f) => !dek.includes("<em>" + f.t.replace(/&/g, "&amp;") + "</em>")); return missing.length === 0 || `missing from the dek: ${missing.map((f) => f.t).join(", ")}`; } },
+  { name: "§04 dek names every post-2022 $1B film", grab: /and only (.+?) ha(?:s|ve) cleared the line since/, want: emList(late1B) },
   { name: "§06 dek widest miss (static)", grab: /widest miss at &minus;\$([0-9]+)M/, want: String(Math.round(-Math.min(...F.filter((f) => f.final && f.budget).map((f) => f.ww - 2.5 * f.budget)) / 1e6)) },
   { name: "§06 dek widest hit (static)", grab: /widest hit at \+\$([0-9.]+)B/, want: (Math.max(...F.filter((f) => f.final && f.budget).map((f) => f.ww - 2.5 * f.budget)) / 1e9).toFixed(2) },
   { name: "§01 year note peaks", grab: /high-water mark, near \$([0-9.]+)B and \$([0-9.]+)B/, want: yearTotal(2018), want2: yearTotal(2019) },
@@ -129,24 +151,46 @@ function countAfter(title, tag) {
 }
 
 // --- run ----------------------------------------------------------------------
-const fails = [];
-for (const c of CLAIMS) {
-  if (c.has && !html.includes(c.has)) {
-    fails.push(`${c.name}: HTML is missing "${c.has}"${c.note ? " (" + c.note + ")" : ""}`);
-  }
-  if (c.grab) {
-    const m = html.match(c.grab);
-    if (!m) { fails.push(`${c.name}: pattern ${c.grab} not found in HTML (sentence changed?)`); }
-    else {
-      const got = (m[1] !== undefined ? m[1] : m[2]);
-      if (String(got) !== String(c.want)) fails.push(`${c.name}: HTML says "${got}", data says "${c.want}"`);
-      if (c.want2 !== undefined && String(m[2]) !== String(c.want2)) fails.push(`${c.name}: HTML upper "${m[2]}", data says "${c.want2}"`);
+function check() {
+  const fails = [], fixes = [];
+  for (const c of CLAIMS) {
+    if (c.has && !html.includes(c.has)) {
+      fails.push(`${c.name}: HTML is missing "${c.has}"${c.note ? " (" + c.note + ")" : ""}`);
+    }
+    if (c.grab) {
+      const m = html.match(new RegExp(c.grab.source, c.grab.flags.replace("d", "") + "d"));
+      if (!m) { fails.push(`${c.name}: pattern ${c.grab} not found in HTML (sentence changed?)`); }
+      else {
+        const got = (m[1] !== undefined ? m[1] : m[2]);
+        const bad1 = String(got) !== String(c.want), bad2 = c.want2 !== undefined && String(m[2]) !== String(c.want2);
+        if (bad1) fails.push(`${c.name}: HTML says "${got}", data says "${c.want}"`);
+        if (bad2) fails.push(`${c.name}: HTML upper "${m[2]}", data says "${c.want2}"`);
+        // rightmost group first, so the earlier group's offsets stay valid
+        if (bad2 && m.indices[2]) fixes.push({ name: c.name, at: m.indices[2], from: m[2], to: String(c.want2) });
+        if (bad1 && m.indices[1]) fixes.push({ name: c.name, at: m.indices[1], from: m[1], to: String(c.want) });
+      }
+    }
+    if (c.also) {
+      const r = c.also();
+      if (r !== true) fails.push(`${c.name}: ${r}`);
     }
   }
-  if (c.also) {
-    const r = c.also();
-    if (r !== true) fails.push(`${c.name}: ${r}`);
+  return { fails, fixes };
+}
+
+let { fails, fixes } = check();
+if (FIX && fixes.length) {
+  // one rewrite per pass, re-checking in between: every offset comes from the text as it stands
+  const done = [];
+  for (let guard = 0; fixes.length && guard < 200; guard++) {
+    const f = fixes[0];
+    html = html.slice(0, f.at[0]) + f.to + html.slice(f.at[1]);
+    done.push(f);
+    ({ fails, fixes } = check());
   }
+  writeFileSync(SRC, html);
+  console.log(`tie-out --fix rewrote ${done.length} static claim(s) in src/index.html:`);
+  done.forEach((f) => console.log(`  ~ ${f.name}: "${f.from}" -> "${f.to}"`));
 }
 
 if (fails.length) {

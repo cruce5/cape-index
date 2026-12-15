@@ -975,8 +975,8 @@
     <div class="wrap">
       <div class="view-head">
         <span class="num">§ 03 &nbsp;/&nbsp; BY RELEASE DATE</span>
-        <h3>Since 2020, no year has produced more than one billion-dollar film</h3>
-        <p class="dek" id="d-bee">Each film on its release date, sized by worldwide gross. Through 2019 the pattern was a few films a year, several of them enormous; 2018 and 2019 alone had seven billion-dollar films between them. Since 2021 the count has held up, four to seven films a year, but the films are smaller and the big bubbles thin out to one a year at most. <em>Brand New Day</em>, still in release, is 2026&rsquo;s. Bubbles ringed in gold crossed $1&nbsp;billion.</p>
+        <h3 id="h-bee">Since 2020, no year has produced more than one billion-dollar film</h3>
+        <p class="dek" id="d-bee">Each film on its release date, sized by worldwide gross. Through 2019 the pattern was a few films a year, several of them enormous; 2018 and 2019 alone had seven billion-dollar films between them. Since 2021 the count has held up, four to seven films a year, but the films are smaller and the big bubbles thin out to one a year at most. Bubbles ringed in gold crossed $1&nbsp;billion.</p>
       </div>
       <div class="card">
         <div class="card-head">
@@ -1001,7 +1001,7 @@
       <div class="view-head">
         <span class="num">§ 04 &nbsp;/&nbsp; SCATTER</span>
         <h3 id="h-scatter">Marvel has cleared $1 billion twelve times. DC four times, Fox and Sony never</h3>
-        <p class="dek" id="d-scatter">Worldwide gross by release date. Above the billion-dollar line sit four DC films (Aquaman, Joker, and both of Nolan&rsquo;s Dark Knight follow-ups); everything else up there is Marvel Studios. Below it, the whole cloud sinks after 2022, and only <em>Deadpool &amp; Wolverine</em> and <em>Spider-Man: Brand New Day</em> have cleared the line since (<em>Spider-Man: Brand New Day</em> still in release).</p>
+        <p class="dek" id="d-scatter">Worldwide gross by release date. Above the billion-dollar line sit four DC films (Aquaman, Joker, and both of Nolan&rsquo;s Dark Knight follow-ups); everything else up there is Marvel Studios. Below it, the whole cloud sinks after 2022, and only <em>Deadpool &amp; Wolverine</em> and <em>Spider-Man: Brand New Day</em> have cleared the line since.</p>
       </div>
       <div class="card">
         <div class="card-head">
@@ -1392,7 +1392,7 @@
           <h4 class="card-title">Definitions</h4>
           <p style="font-size:14px;color:var(--ink-2)"><b>2025&nbsp;$</b> rescales every gross and budget by annual US inflation (CPI-U). It answers what those dollars are worth today, not how many tickets a film sold. Read it as real-terms scale, not an admissions count.</p>
         <p style="font-size:14px;color:var(--ink-2)"><b>Break-even</b> is estimated at <b>2.5&times; the production budget</b>, a rough proxy that folds in marketing and the theater&rsquo;s cut. Home video, streaming and licensing are not in it, so a &ldquo;loss&rdquo; here is a theatrical shortfall, not a studio write-down.</p>
-          <p style="font-size:14px;color:var(--ink-2)"><b>Still in release</b> films (marked <span class="inrelease">&#9678;</span>) carry grosses as of <span id="asof">September 2026</span> and will climb. The rule, applied everywhere: they are <b>held out of anything that needs a finished number</b> (profit, break-even, the ROI ranking, the reviews scatter, the legs chart, and the ledger&rsquo;s opening and multiplier medians) and <b>counted in anything that describes the slate as it stands</b> (totals, gross medians, the $1B and $2B clubs, the treemap). <span id="ratio-pair">So <em>Brand New Day</em> is in §02&rsquo;s $2B count and out of §06 entirely; without it the Marvel-to-DC ratio reads 2.60 rather than 2.80.</span></p>
+          <p style="font-size:14px;color:var(--ink-2)"><b>Still in release</b> films (marked <span class="inrelease">&#9678;</span>) carry grosses as of <span id="asof">December 2026</span> and will climb. A film counts as in release for 90 days after it opens. The rule, applied everywhere: they are <b>held out of anything that needs a finished number</b> (profit, break-even, the ROI ranking, the reviews scatter, the legs chart, and the ledger&rsquo;s opening and multiplier medians) and <b>counted in anything that describes the slate as it stands</b> (totals, gross medians, the $1B and $2B clubs, the treemap). <span id="ratio-pair">Every film in the set has finished its run.</span></p>
         </div>
       </div>
       <div class="card" style="margin-top:20px">
@@ -4009,11 +4009,21 @@
       var inProgress = FILMS.some(function (f) { return yearOf(f) === thisYr && !f.final; });
       FILMS.filter(function (f) { return yearOf(f) >= 2021 && f.final && !(inProgress && yearOf(f) === thisYr); }).forEach(function (f) { perYear[yearOf(f)] = (perYear[yearOf(f)] || 0) + 1; });
       var counts = Object.keys(perYear).map(function (y) { return perYear[y]; });
+      // the most billion-dollar films any year since 2020 has produced, and which years beat one:
+      // the headline was typed as "no year more than one" and 2026 then produced two
+      var b1Year = {};
+      FILMS.filter(function (f) { return yearOf(f) >= 2020 && val(f, "ww") >= 1e9; }).forEach(function (f) { b1Year[yearOf(f)] = (b1Year[yearOf(f)] || 0) + 1; });
+      var b1Max = Math.max.apply(null, [1].concat(Object.keys(b1Year).map(function (y) { return b1Year[y]; })));
+      var multi = Object.keys(b1Year).filter(function (y) { return b1Year[y] > 1; });
+      var h3b = document.getElementById("h-bee");
+      if (h3b) h3b.textContent = (multi.length === 0 ? "Since 2020, no year has produced more than one billion-dollar film"
+        : multi.length === 1 ? "Since 2020, only " + multi[0] + " has produced more than one billion-dollar film"
+        : "Since 2020, no year has produced more than " + num(b1Max) + " billion-dollar films") + basis;
       d3.innerHTML = "Each film on its release date, sized by worldwide gross" + (real ? " in 2025 dollars" : "") +
         ". Through 2019 the pattern was a few films a year, several of them enormous; 2018 and 2019 alone had " + num(big1819) +
         " billion-dollar films between them. Since 2021 the count has held up, " + num(Math.min.apply(null, counts)) + " to " + num(Math.max.apply(null, counts)) +
-        " films a year, but the films are smaller and the big bubbles thin out to one a year at most." +
-        (open1B.length ? " " + list(open1B) + ", still in release, is " + thisYear + "&rsquo;s." : "") + " Bubbles ringed in gold crossed $1&nbsp;billion" + basis + ".";
+        " films a year, but the films are smaller and the big bubbles thin out to " + num(b1Max) + " a year at most." +
+        (open1B.length ? " " + list(open1B) + (open1B.length === 1 ? " is" : " are") + " still in release." : "") + " Bubbles ringed in gold crossed $1&nbsp;billion" + basis + ".";
     }
     var h4 = document.getElementById("h-scatter");
     if (h4) {
@@ -4064,7 +4074,7 @@
       var withR = sum(side.films) / sum(dcs);
       var without = sum(side.films.filter(function (f) { return f.final; })) / sum(dcs.filter(function (f) { return f.final; }));
       rp.innerHTML = open.length
-        ? "So " + list(open) + (open.length === 1 ? " is" : " are") + " in §02&rsquo;s $2B count and out of §06 entirely; without " + (open.length === 1 ? "it" : "them") + " the " + side.name + "-to-DC ratio reads " + without.toFixed(2) + " rather than " + withR.toFixed(2) + "."
+        ? "So " + list(open) + (open.length === 1 ? " is" : " are") + " counted in the totals and out of §06 entirely; without " + (open.length === 1 ? "it" : "them") + " the " + side.name + "-to-DC ratio reads " + without.toFixed(2) + " rather than " + withR.toFixed(2) + "."
         : "Every film in the set has finished its run.";
     }
     var sp = document.getElementById("smallprint");

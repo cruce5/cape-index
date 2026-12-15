@@ -4,7 +4,7 @@
 //
 // Output: data/scraped.json  (one record per film, with resolved BOM id,
 // the matched search blurb for eyeballing, and the parsed summary box.)
-import { fetchText, resolveTitleId, parseTitlePage, sleep, jitter, io, ROOT, RAW_DIR } from "./lib-bom.mjs";
+import { fetchText, resolveTitleId, parseTitlePage, parseReleaseGroupPage, sleep, jitter, io, ROOT, RAW_DIR } from "./lib-bom.mjs";
 import { readFileSync, writeFileSync, existsSync, rmSync } from "node:fs";
 import { join } from "node:path";
 
@@ -29,6 +29,14 @@ const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)
 const outPath = join(ROOT, "data/scraped.json");
 const results = existsSync(outPath) ? JSON.parse(readFileSync(outPath, "utf8")) : {};
 
+// A film that had a worldwide gross last run and comes back with none has not been un-released: the
+// page failed to parse (Box Office Mojo's 2026-12 redesign emptied 61 of 93 this way and would have
+// cut the dataset to 41 films). Its last good record is kept, flagged stale, and the run exits
+// non-zero once too many pile up, so a layout change stops the deploy without touching the data.
+const STALE_LIMIT = Number(process.env.BOM_STALE_LIMIT ?? 5);
+const OPENING_SETTLED_DAYS = 60; // after this an opening weekend no longer moves; carry it forward
+const stale = [];
+
 let netHits = 0;
 async function cachedFetch(url, cacheKey) {
   const file = join(RAW_DIR, cacheKey + ".html");
@@ -48,6 +56,7 @@ for (const t of targets) {
     if (ageDays < REFRESH_MAX_AGE_DAYS) {
       const bom = results[key]?.bom_id || t.bom_id;
       if (bom) { const rf = join(RAW_DIR, "title-" + bom + ".html"); if (existsSync(rf)) rmSync(rf); }
+      if (results[key]?.parsed?.worldwide != null) t.prev = results[key];
       delete results[key];
       console.log(`refresh  ${t.title} (${t.year}) — re-fetching`);
     }
@@ -77,13 +86,54 @@ for (const t of targets) {
     candidates = r.candidates;
   }
 
-  const titleHtml = await cachedFetch(`https://www.boxofficemojo.com/title/${id}/`, "title-" + id);
+  let titleHtml = null;
+  try {
+    titleHtml = await cachedFetch(`https://www.boxofficemojo.com/title/${id}/`, "title-" + id);
+  } catch (err) {
+    if (!t.prev) throw err;
+    console.log(`   fetch failed (${err.message})`);
+  }
+  if (!titleHtml && t.prev) {
+    results[key] = { ...t.prev, stale: true, stale_since: t.prev.stale_since || new Date().toISOString() };
+    writeFileSync(outPath, JSON.stringify(results, null, 2) + "\n");
+    stale.push(t.title);
+    console.log(`   STALE  no page; kept ww=${t.prev.parsed.worldwide} from ${t.prev.scraped_at}`);
+    continue;
+  }
   if (!titleHtml) {
     results[key] = { ...t, bom_id: id, matchedText, status: "title-404" };
     writeFileSync(outPath, JSON.stringify(results, null, 2) + "\n");
     continue;
   }
   const parsed = parseTitlePage(titleHtml);
+  const prev = t.prev;
+  if (parsed.worldwide == null && prev) {
+    results[key] = { ...prev, stale: true, stale_since: prev.stale_since || new Date().toISOString() };
+    writeFileSync(outPath, JSON.stringify(results, null, 2) + "\n");
+    stale.push(t.title);
+    console.log(`   STALE  no gross parsed from a page that had one; kept ww=${prev.parsed.worldwide} from ${prev.scraped_at}`);
+    continue;
+  }
+  // The 2026-12 layout keeps the domestic opening on the release-group page. A settled opening is
+  // carried forward; a recent or never-seen one costs one more request.
+  if (parsed.worldwide != null && parsed.opening_weekend_domestic == null) {
+    const ageDays = (Date.now() - Date.parse(t.release_date)) / 864e5;
+    const known = prev?.parsed?.opening_weekend_domestic ?? null;
+    if (known != null && ageDays > OPENING_SETTLED_DAYS) {
+      parsed.opening_weekend_domestic = known;
+    } else if (parsed.original_release_group) {
+      const rgFile = join(RAW_DIR, "rg-" + id + ".html");
+      if (REFRESH && existsSync(rgFile)) rmSync(rgFile);
+      const rgHtml = await cachedFetch("https://www.boxofficemojo.com" + parsed.original_release_group, "rg-" + id);
+      parsed.opening_weekend_domestic = (rgHtml ? parseReleaseGroupPage(rgHtml).opening_weekend_domestic : null) ?? known;
+    } else {
+      parsed.opening_weekend_domestic = known;
+    }
+  }
+  // fields the page dropped this time but had before (a budget, a rating) are kept, not nulled
+  if (parsed.worldwide != null && prev?.parsed) {
+    for (const k of ["budget", "mpaa", "running_time_minutes", "distributor", "genres", "earliest_release_date"]) parsed[k] ??= prev.parsed[k] ?? null;
+  }
   const status = parsed.worldwide == null ? "unreleased-or-no-gross" : "ok";
   results[key] = {
     title: t.title,
@@ -103,4 +153,11 @@ for (const t of targets) {
   console.log(`   ${status}  dom=${parsed.domestic} intl=${parsed.international} ww=${parsed.worldwide} open=${parsed.opening_weekend_domestic} budget=${parsed.budget}`);
 }
 
+if (stale.length) {
+  console.log(`\nSTALE: ${stale.length} film(s) kept their last good figures: ${stale.join(", ")}`);
+  if (stale.length > STALE_LIMIT) {
+    console.error(`More than ${STALE_LIMIT} pages failed to parse. Box Office Mojo has probably changed its layout; fix parseTitlePage in scripts/lib-bom.mjs. Data left as it was.`);
+    process.exitCode = 1;
+  }
+}
 console.log(`\nDone. ${Object.keys(results).length} records, ${netHits} network hits this run. -> data/scraped.json`);

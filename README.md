@@ -19,7 +19,7 @@ continuity**: a shared universe, a trilogy, or a film with a theatrical sequel
 released or in production.
 One-and-done films with no sequel are out (no franchise arc to compare).
 
-**In (91 films):**
+**In:**
 
 | Code | Group | What it covers |
 |------|-------|----------------|
@@ -53,15 +53,18 @@ npm run build                # inline everything into dist/index.html + og.png
 
 Grosses are scraped from Box Office Mojo, one title page at a time, and the scraper matches each film to the right page automatically. Budgets are the **production**
 budget (r/boxoffice convention, not marketing-inclusive); break-even is estimated
-at 2.5× that. In-release films are marked and held out of the profit tallies.
+at 2.5× that. A film counts as in release for 90 days after it opens; in-release films are marked and held out of the profit tallies.
 About a third of the budgets are estimates, marked `est.` in the ledger.
 
 ## Weekly refresh
 
-`scripts/weekly-rebuild.ps1` (Windows Task Scheduler, Mondays) re-scrapes only the
-films still in motion (released within ~10 months, or not out yet), rebuilds, and
-deploys. Older films stay frozen. It aborts before deploying on any failure and
-logs to `scripts/weekly-rebuild.log`.
+`scripts/weekly-rebuild.ps1` (Windows Task Scheduler, Mondays) re-scrapes every film
+(a re-release lands on the original film's page), rebuilds, and deploys. It aborts before deploying on any failure and logs to
+`scripts/weekly-rebuild.log`. A page that stops parsing keeps its last good figures, and more
+than five of those stops the run: that is Box Office Mojo changing its layout, as it did in
+December 2026. Counts and generated headlines in the static copy are brought back in step with
+the data by `node scripts/tie-out.mjs --fix`; any other claim that drifts still stops the deploy.
+A new film's cast still needs `npm run cast` by hand.
 
 Set up: copy `scripts/local.env.example.ps1` to `scripts/local.env.ps1` and put
 your OMDb key in it (gitignored).

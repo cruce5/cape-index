@@ -133,12 +133,50 @@ export function parseTitlePage(html) {
     } else if (label === "Genres") out.genres = val;
   }
 
+  // The December 2026 redesign: totals moved to a "hero" block, the detail rows became a meta list,
+  // and the domestic opening left the title page for the release-group page (parseReleaseGroupPage).
+  // Box Office Mojo served both layouts side by side during the rollout, so both are read.
+  const heroMoney = (label) => {
+    const m = html.match(new RegExp('mojo-hero-total-label">(?:\\s*<span[^>]*></span>)?\\s*' + label + '\\b[\\s\\S]{0,160}?mojo-hero-total-value">([^<]+)<'));
+    return m ? money(m[1]) : null;
+  };
+  if (html.includes("mojo-hero-totals")) {
+    out.layout = "2026-12";
+    out.worldwide ??= heroMoney("Worldwide");
+    out.domestic ??= heroMoney("Domestic");
+    out.international ??= heroMoney("International");
+    const bud = html.match(/mojo-hero-budget-value">([^<]+)</);
+    if (bud) out.budget ??= money(bud[1]);
+    const meta = html.match(/<ul class="mojo-title-meta">([\s\S]*?)<\/ul>/);
+    if (meta) {
+      for (const li of meta[1].matchAll(/<li([^>]*)>([\s\S]*?)<\/li>/g)) {
+        const val = strip(li[2].replace(/&middot;/g, " "));
+        const hm = val.match(/^(?:(\d+)\s*hr)?\s*(?:(\d+)\s*min)?$/);
+        if (li[1].includes("genres")) out.genres ??= val;
+        else if (val && hm && (hm[1] || hm[2])) out.running_time_minutes ??= (Number(hm[1] || 0) * 60) + Number(hm[2] || 0) || null;
+        else if (/^(G|PG|PG-13|R|NC-17|Not Rated|Unrated)$/i.test(val)) out.mpaa ??= val;
+      }
+    }
+    const dist = html.match(/Domestic Distributor:\s*<\/span>\s*<a[^>]*>([^<]+)</);
+    if (dist) out.distributor ??= strip(dist[1]);
+    const erd = html.match(/Earliest Release Date[\s\S]{0,200}?mojo-area-banner-value[^>]*>([^<]+)</);
+    if (erd) out.earliest_release_date ??= strip(erd[1]);
+    const og = html.match(/href="(\/releasegroup\/gr\d+\/)[^"]*">Original Release</);
+    if (og) out.original_release_group = og[1];
+  }
+
   // International fallback: worldwide - domestic when BOM omits the split.
   if (out.international == null && out.worldwide != null && out.domestic != null) {
     out.international = out.worldwide - out.domestic;
     out._international_derived = true;
   }
   return out;
+}
+
+// The domestic opening weekend, from a release-group page (the 2026-12 layout keeps it there).
+export function parseReleaseGroupPage(html) {
+  const m = html.match(/Opening Weekend\s*<span[^>]*>\(domestic\)<\/span>\s*<\/span>\s*<br\/?>\s*<span[^>]*>\s*<span class="money">([^<]+)</);
+  return { opening_weekend_domestic: m ? money(m[1]) : null };
 }
 
 export const io = { readFileSync, writeFileSync, existsSync, join };

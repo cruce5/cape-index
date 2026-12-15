@@ -30,7 +30,9 @@ function laterReleaseGroups(bomId, releaseYear) {
   const p = join(ROOT, `data/raw/title-${bomId}.html`);
   if (!bomId || !existsSync(p)) return [];
   const h = readFileSync(p, "utf8");
-  const start = h.indexOf(">By Release<");
+  // ">By Release<" is the old layout's heading; the 2026-12 redesign calls the same table "Releases"
+  let start = h.indexOf(">By Release<");
+  if (start < 0) start = h.indexOf(">Releases</h3>");
   if (start < 0) return [];
   const table = h.slice(start, h.indexOf("</table>", start));
   const money = (cell) => { const m = cell.match(/\$([\d,]+)/); return m ? Number(m[1].replace(/,/g, "")) : 0; };
@@ -65,10 +67,12 @@ const additionMeta = new Map(
 );
 
 const CANON_TITLE = { "Joker: Folie a Deux": "Joker: Folie à Deux" };
-// Releases before this are treated as done in theatres; later ones carry the "still in release" marker
-// and stay out of the profit tallies. Nudge forward as runs end — 2026-07-01 keeps Supergirl (Jun 26,
-// now on digital) in the profit math while Spider-Man: Brand New Day (Jul 31) is still running.
-const FINAL_CUTOFF = "2026-07-01";
+// A film counts as still in release for this many days after it opens, then as done in theatres:
+// in the profit tallies, without the marker. This was a hand-set date that had to be nudged as runs
+// ended, and it sat at 2026-07-01 into December with Brand New Day ($2.5B, long finished) still
+// held out of the profit chart. FINAL_AFTER_DAYS in the environment overrides it.
+const FINAL_AFTER_DAYS = Number(process.env.FINAL_AFTER_DAYS ?? 90);
+const FINAL_CUTOFF = new Date(Date.now() - FINAL_AFTER_DAYS * 864e5).toISOString().slice(0, 10);
 
 const films = [];
 const heldOut = [];

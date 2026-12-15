@@ -70,6 +70,10 @@ try {
     Say "NOTE: film count changed ($before -> $after). Run 'npm run cast' to refresh the roster, then rebuild."
   }
 
+  # static prose that is a plain count or a generated headline follows the data (a new film makes
+  # it 93, not a failed deploy); every other claim that has drifted still fails the build below
+  Run "tie-out --fix" { node scripts/tie-out.mjs --fix }
+
   Run "build" { npm run --silent build }
 }
 catch {
@@ -96,7 +100,7 @@ if ($Commit) {
   # otherwise every Monday lands a no-op "Weekly data refresh" on GitHub
   node scripts/data-changed.mjs | ForEach-Object { Say $_ }
   $realChange = ($LASTEXITCODE -ne 0)
-  git add data 2>$null
+  git add data src/index.html 2>$null
   if ($realChange) {
     $stamp = Get-Date -Format "yyyy-MM-dd"
     git commit -m "Weekly data refresh $stamp" | Out-Null

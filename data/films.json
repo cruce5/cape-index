@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-07T16:14:35.022Z",
+    "generated": "2026-12-14T16:32:51.021Z",
     "currency": "USD",
     "grosses": "nominal lifetime worldwide gross from Box Office Mojo; box_office_real_2025 = CPI-U adjusted to 2025 dollars, each later release (re-release, recut) at its own year",
     "source_of_truth": "Box Office Mojo (boxofficemojo.com) title pages",
@@ -72,7 +72,7 @@
         "earliest_release_date": "Thu Jul 13, 2000 (Australia)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 53.08,
@@ -140,7 +140,7 @@
         "earliest_release_date": "Fri May 3, 2002 (18 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 50.37,
@@ -179,7 +179,7 @@
       },
       "budget": 78000000,
       "runtime_minutes": 103,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
@@ -198,10 +198,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Fri Feb 14, 2003 (EMEA, Domestic)"
+        "earliest_release_date": "Fri Feb 14, 2003 (Domestic, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 57.23,
@@ -240,13 +240,11 @@
       },
       "budget": 110000000,
       "runtime_minutes": 134,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -257,10 +255,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 30, 2003 (24 areas)"
+        "earliest_release_date": "Wed Apr 30, 2003"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 52.72,
@@ -308,7 +306,7 @@
       ],
       "budget": 200000000,
       "runtime_minutes": 128,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Sony Pictures Releasing",
       "genres": [
         "Action",
@@ -328,7 +326,7 @@
         "earliest_release_date": "Wed Jun 30, 2004 (19 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 47.58,
@@ -389,7 +387,7 @@
         "earliest_release_date": "Wed Jan 12, 2005 (Lesser Antilles)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 42.83,
@@ -479,7 +477,7 @@
       ],
       "budget": 150000000,
       "runtime_minutes": 140,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Crime"
@@ -495,7 +493,7 @@
         "earliest_release_date": "Wed Jun 15, 2005 (6 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 55.08,
@@ -553,10 +551,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Jul 6, 2005 (LATAM, APAC)"
+        "earliest_release_date": "Wed Jul 6, 2005 (APAC, LATAM)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 46.38,
@@ -595,13 +593,11 @@
       },
       "budget": 210000000,
       "runtime_minutes": 104,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -612,10 +608,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed May 24, 2006 (13 areas)"
+        "earliest_release_date": "Wed May 24, 2006"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 50.9,
@@ -654,13 +650,11 @@
       },
       "budget": 110000000,
       "runtime_minutes": 110,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Sony Pictures Releasing",
       "genres": [
         "Action",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -671,10 +665,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Feb 14, 2007 (9 areas)"
+        "earliest_release_date": "Wed Feb 14, 2007"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 50.63,
@@ -749,7 +743,7 @@
         "earliest_release_date": "Tue May 1, 2007 (18 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 38.09,
@@ -788,15 +782,12 @@
       },
       "budget": 130000000,
       "runtime_minutes": 92,
-      "mpaa": null,
+      "mpaa": "PG",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -807,10 +798,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Jun 13, 2007 (9 areas)"
+        "earliest_release_date": "Wed Jun 13, 2007"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 43.7,
@@ -858,13 +849,11 @@
       ],
       "budget": 140000000,
       "runtime_minutes": 125,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Paramount Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -879,10 +868,10 @@
         "worldwide": 585796247
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 30, 2008 (29 areas)"
+        "earliest_release_date": "Wed Apr 30, 2008"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 54.46,
@@ -921,11 +910,10 @@
       },
       "budget": 150000000,
       "runtime_minutes": 112,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Universal Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -940,10 +928,10 @@
         "worldwide": 264770996
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Jun 11, 2008 (Ukraine)"
+        "earliest_release_date": "Wed Jun 11, 2008"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 50.91,
@@ -1047,11 +1035,10 @@
       ],
       "budget": 185000000,
       "runtime_minutes": 152,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Crime",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -1062,10 +1049,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Jul 16, 2008 (Taiwan)"
+        "earliest_release_date": "Wed Jul 16, 2008"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 53.05,
@@ -1122,7 +1109,7 @@
         "earliest_release_date": "Wed Apr 29, 2009 (28 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 48.22,
@@ -1161,11 +1148,10 @@
       },
       "budget": 200000000,
       "runtime_minutes": 124,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Paramount Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -1180,10 +1166,10 @@
         "worldwide": 623933331
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 28, 2010 (EMEA)"
+        "earliest_release_date": "Wed Apr 28, 2010"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 50.07,
@@ -1222,11 +1208,10 @@
       },
       "budget": 150000000,
       "runtime_minutes": 115,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Paramount Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Fantasy"
       ],
       "scores": {
@@ -1241,10 +1226,10 @@
         "worldwide": 449326618
       },
       "bom_meta": {
-        "earliest_release_date": "Thu Apr 21, 2011 (Australia)"
+        "earliest_release_date": "Thu Apr 21, 2011"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 40.29,
@@ -1283,11 +1268,10 @@
       },
       "budget": 160000000,
       "runtime_minutes": 131,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -1298,10 +1282,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Jun 1, 2011 (EMEA)"
+        "earliest_release_date": "Wed Jun 1, 2011"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 41.52,
@@ -1364,7 +1348,7 @@
         "earliest_release_date": "Fri Jul 22, 2011 (Domestic, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 47.67,
@@ -1403,13 +1387,11 @@
       },
       "budget": 57000000,
       "runtime_minutes": 96,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Sony Pictures Releasing",
       "genres": [
         "Action",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -1420,10 +1402,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Feb 15, 2012 (EMEA)"
+        "earliest_release_date": "Wed Feb 15, 2012"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 39.06,
@@ -1490,10 +1472,10 @@
         "worldwide": 1520538536
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 25, 2012 (EMEA, APAC)"
+        "earliest_release_date": "Wed Apr 25, 2012 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 41,
@@ -1550,7 +1532,7 @@
         "earliest_release_date": "Thu Jun 28, 2012 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 34.63,
@@ -1634,10 +1616,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Thu Jul 19, 2012 (APAC, EMEA)"
+        "earliest_release_date": "Thu Jul 19, 2012 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 41.29,
@@ -1704,10 +1686,10 @@
         "worldwide": 1215577205
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 24, 2013 (EMEA, APAC)"
+        "earliest_release_date": "Wed Apr 24, 2013 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 33.65,
@@ -1770,7 +1752,7 @@
         "earliest_release_date": "Wed Jun 12, 2013 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 43.43,
@@ -1809,13 +1791,11 @@
       },
       "budget": 120000000,
       "runtime_minutes": 126,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -1826,10 +1806,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Jul 24, 2013 (EMEA)"
+        "earliest_release_date": "Wed Jul 24, 2013"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 31.95,
@@ -1868,15 +1848,12 @@
       },
       "budget": 170000000,
       "runtime_minutes": 112,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -1891,10 +1868,10 @@
         "worldwide": 644783140
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Oct 30, 2013 (EMEA, APAC)"
+        "earliest_release_date": "Wed Oct 30, 2013"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 32,
@@ -1956,10 +1933,10 @@
         "worldwide": 714421503
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Mar 26, 2014 (EMEA, APAC)"
+        "earliest_release_date": "Wed Mar 26, 2014 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 36.36,
@@ -2014,13 +1991,11 @@
       ],
       "budget": 200000000,
       "runtime_minutes": 142,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Sony Pictures Releasing",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -2031,10 +2006,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 16, 2014 (Belgium)"
+        "earliest_release_date": "Wed Apr 16, 2014"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -2074,15 +2049,12 @@
       },
       "budget": 200000000,
       "runtime_minutes": 132,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -2093,10 +2065,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed May 21, 2014 (APAC, EMEA)"
+        "earliest_release_date": "Wed May 21, 2014"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 31.35,
@@ -2172,7 +2144,7 @@
         "earliest_release_date": "Wed Jul 30, 2014 (Iceland)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 43.15,
@@ -2241,10 +2213,10 @@
         "worldwide": 1405018048
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 22, 2015 (EMEA, APAC)"
+        "earliest_release_date": "Wed Apr 22, 2015 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 32.67,
@@ -2283,13 +2255,11 @@
       },
       "budget": 130000000,
       "runtime_minutes": 117,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Comedy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -2304,10 +2274,10 @@
         "worldwide": 519311965
       },
       "bom_meta": {
-        "earliest_release_date": "Fri Jul 10, 2015 (Bulgaria)"
+        "earliest_release_date": "Fri Jul 10, 2015"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 34.7,
@@ -2375,7 +2345,7 @@
         "earliest_release_date": "Tue Feb 9, 2016 (Taiwan)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 46.38,
@@ -2423,7 +2393,7 @@
       ],
       "budget": 250000000,
       "runtime_minutes": 151,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Sci-Fi"
@@ -2440,10 +2410,10 @@
         "worldwide": 873637528
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Mar 23, 2016 (EMEA, APAC)"
+        "earliest_release_date": "Wed Mar 23, 2016"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 37.78,
@@ -2491,11 +2461,10 @@
       ],
       "budget": 250000000,
       "runtime_minutes": 147,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -2510,10 +2479,10 @@
         "worldwide": 1155046416
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 27, 2016 (APAC, EMEA)"
+        "earliest_release_date": "Wed Apr 27, 2016"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 35.33,
@@ -2552,13 +2521,11 @@
       },
       "budget": 178000000,
       "runtime_minutes": 144,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -2569,10 +2536,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed May 18, 2016 (APAC, EMEA)"
+        "earliest_release_date": "Wed May 18, 2016"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 28.58,
@@ -2611,15 +2578,12 @@
       },
       "budget": 175000000,
       "runtime_minutes": 123,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -2634,10 +2598,10 @@
         "worldwide": 746846894
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Aug 3, 2016 (APAC, EMEA)"
+        "earliest_release_date": "Wed Aug 3, 2016"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 43.39,
@@ -2711,7 +2675,7 @@
         "earliest_release_date": "Tue Oct 25, 2016 (United Kingdom)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 34.32,
@@ -2759,15 +2723,12 @@
       ],
       "budget": 97000000,
       "runtime_minutes": 137,
-      "mpaa": null,
+      "mpaa": "R",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Drama",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -2778,10 +2739,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Mar 1, 2017 (12 areas)"
+        "earliest_release_date": "Wed Mar 1, 2017"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 36.54,
@@ -2854,10 +2815,10 @@
         "worldwide": 863756051
       },
       "bom_meta": {
-        "earliest_release_date": "Tue Apr 25, 2017 (EMEA, APAC)"
+        "earliest_release_date": "Tue Apr 25, 2017 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 45.13,
@@ -2912,17 +2873,13 @@
       ],
       "budget": 149000000,
       "runtime_minutes": 141,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "War"
       ],
       "scores": {
@@ -2937,10 +2894,10 @@
         "worldwide": 822854286
       },
       "bom_meta": {
-        "earliest_release_date": "Tue May 30, 2017 (APAC)"
+        "earliest_release_date": "Tue May 30, 2017"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 50.1,
@@ -3019,7 +2976,7 @@
         "earliest_release_date": "Wed Jul 5, 2017 (8 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 38.02,
@@ -3095,7 +3052,7 @@
         "earliest_release_date": "Tue Oct 24, 2017 (United Kingdom)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 36.84,
@@ -3143,9 +3100,10 @@
       ],
       "budget": 300000000,
       "runtime_minutes": 120,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
+        "Action",
         "Sci-Fi"
       ],
       "scores": {
@@ -3160,10 +3118,10 @@
         "worldwide": 657926987
       },
       "bom_meta": {
-        "earliest_release_date": "Tue Oct 17, 2017 (Lithuania)"
+        "earliest_release_date": "Tue Oct 17, 2017"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -3212,13 +3170,11 @@
       ],
       "budget": 200000000,
       "runtime_minutes": 134,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -3233,10 +3189,10 @@
         "worldwide": 1349926083
       },
       "bom_meta": {
-        "earliest_release_date": "Tue Feb 13, 2018 (APAC, EMEA)"
+        "earliest_release_date": "Tue Feb 13, 2018"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 51.89,
@@ -3308,7 +3264,7 @@
         "earliest_release_date": "Wed Apr 25, 2018 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 33.07,
@@ -3363,15 +3319,12 @@
       ],
       "budget": 110000000,
       "runtime_minutes": 119,
-      "mpaa": null,
+      "mpaa": "R",
       "distributor": "20th Century Fox",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Comedy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -3382,10 +3335,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed May 16, 2018 (18 areas)"
+        "earliest_release_date": "Wed May 16, 2018"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 41.3,
@@ -3450,7 +3403,7 @@
         "earliest_release_date": "Wed Jul 4, 2018 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -3519,7 +3472,7 @@
         "earliest_release_date": "Wed Oct 3, 2018 (7 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 24.94,
@@ -3574,15 +3527,12 @@
       ],
       "budget": 160000000,
       "runtime_minutes": 143,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -3597,10 +3547,10 @@
         "worldwide": 1148528393
       },
       "bom_meta": {
-        "earliest_release_date": "Fri Dec 7, 2018 (China)"
+        "earliest_release_date": "Fri Dec 7, 2018"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -3649,13 +3599,11 @@
       ],
       "budget": 160000000,
       "runtime_minutes": 123,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -3670,10 +3618,10 @@
         "worldwide": 1131416446
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Mar 6, 2019 (EMEA, APAC)"
+        "earliest_release_date": "Wed Mar 6, 2019"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 37.73,
@@ -3728,15 +3676,12 @@
       ],
       "budget": 100000000,
       "runtime_minutes": 132,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Comedy",
-        "&middot;",
         "Fantasy"
       ],
       "scores": {
@@ -3751,10 +3696,10 @@
         "worldwide": 367799011
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Apr 3, 2019 (APAC, EMEA)"
+        "earliest_release_date": "Wed Apr 3, 2019"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 38.19,
@@ -3780,24 +3725,24 @@
       },
       "box_office": {
         "domestic": 898471864,
-        "international": 2044275725,
-        "worldwide": 2942747589,
+        "international": 2044279103,
+        "worldwide": 2942750967,
         "opening_weekend_domestic": 357115007,
         "widest_release_theaters": null,
         "is_final": true
       },
       "box_office_real_2025": {
         "domestic": 1121555438,
-        "international": 2548741689,
-        "worldwide": 3670297127
+        "international": 2548745067,
+        "worldwide": 3670300505
       },
       "later_releases": [
         {
           "name": "2026 Re-release",
           "year": 2026,
           "domestic": 40098864,
-          "international": 103209625,
-          "worldwide": 143308489
+          "international": 103213003,
+          "worldwide": 143311867
         }
       ],
       "budget": 356000000,
@@ -3826,7 +3771,7 @@
         "earliest_release_date": "Wed Apr 24, 2019 (20 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 30.53,
@@ -3835,7 +3780,7 @@
         "opening_share_worldwide": 12.14,
         "roi_worldwide": 8.27,
         "breakeven_worldwide": 890000000,
-        "profit_vs_breakeven": 2052747589,
+        "profit_vs_breakeven": 2052750967,
         "profitable": true,
         "budget_real_2025": 448521261
       }
@@ -3885,7 +3830,7 @@
         "earliest_release_date": "Wed Jun 5, 2019 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 26.08,
@@ -3924,17 +3869,13 @@
       },
       "budget": 160000000,
       "runtime_minutes": 129,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Sony Pictures Releasing",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Comedy",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -3949,10 +3890,10 @@
         "worldwide": 1131927996
       },
       "bom_meta": {
-        "earliest_release_date": "Fri Jun 28, 2019 (APAC, China)"
+        "earliest_release_date": "Fri Jun 28, 2019"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 34.54,
@@ -4014,7 +3955,7 @@
       ],
       "budget": 55000000,
       "runtime_minutes": 122,
-      "mpaa": null,
+      "mpaa": "R",
       "distributor": "Warner Bros.",
       "genres": [
         "Drama",
@@ -4032,7 +3973,7 @@
         "earliest_release_date": "Wed Oct 2, 2019 (APAC, LATAM)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 31.09,
@@ -4104,7 +4045,7 @@
         "earliest_release_date": "Wed Feb 5, 2020 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 40.95,
@@ -4143,15 +4084,12 @@
       },
       "budget": 67000000,
       "runtime_minutes": 94,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "20th Century Studios",
       "genres": [
         "Action",
-        "&middot;",
         "Horror",
-        "&middot;",
         "Mystery",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -4162,10 +4100,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Aug 26, 2020 (EMEA)"
+        "earliest_release_date": "Wed Aug 26, 2020"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -4226,10 +4164,10 @@
         "worldwide": 169601036
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Dec 16, 2020 (EMEA, LATAM)"
+        "earliest_release_date": "Wed Dec 16, 2020 (LATAM, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4293,7 +4231,7 @@
         "earliest_release_date": "Wed Jul 7, 2021 (EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4333,15 +4271,12 @@
       },
       "budget": 185000000,
       "runtime_minutes": 132,
-      "mpaa": null,
+      "mpaa": "R",
       "distributor": "Warner Bros.",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Comedy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -4356,10 +4291,10 @@
         "worldwide": 168717425
       },
       "bom_meta": {
-        "earliest_release_date": "Sat May 8, 2021 (Italy)"
+        "earliest_release_date": "Sat May 8, 2021"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 33.08,
@@ -4398,15 +4333,12 @@
       },
       "budget": 150000000,
       "runtime_minutes": 132,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -4421,10 +4353,10 @@
         "worldwide": 432243292
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Sep 1, 2021 (APAC, EMEA)"
+        "earliest_release_date": "Wed Sep 1, 2021"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4464,21 +4396,15 @@
       },
       "budget": 110000000,
       "runtime_minutes": 97,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Sony Pictures Releasing",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Crime",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Horror",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -4489,10 +4415,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Thu Sep 30, 2021 (Russia/CIS)"
+        "earliest_release_date": "Thu Sep 30, 2021"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -4555,10 +4481,10 @@
         "worldwide": 402064899
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Nov 3, 2021 (EMEA, APAC)"
+        "earliest_release_date": "Wed Nov 3, 2021 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4647,7 +4573,7 @@
         "earliest_release_date": "Wed Dec 15, 2021 (14 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 42.41,
@@ -4722,7 +4648,7 @@
         "earliest_release_date": "Tue Mar 1, 2022 (South Korea)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 47.85,
@@ -4761,17 +4687,13 @@
       },
       "budget": 75000000,
       "runtime_minutes": 104,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Columbia Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Horror",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -4782,10 +4704,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Mar 30, 2022 (EMEA, APAC)"
+        "earliest_release_date": "Wed Mar 30, 2022"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -4825,15 +4747,12 @@
       },
       "budget": 350600000,
       "runtime_minutes": 126,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Fantasy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -4848,10 +4767,10 @@
         "worldwide": 955775804
       },
       "bom_meta": {
-        "earliest_release_date": "Wed May 4, 2022 (EMEA, APAC)"
+        "earliest_release_date": "Wed May 4, 2022"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4919,7 +4838,7 @@
         "earliest_release_date": "Wed Jul 6, 2022 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -4985,7 +4904,7 @@
         "earliest_release_date": "Fri Oct 14, 2022 (Iceland)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5025,15 +4944,12 @@
       },
       "budget": 250000000,
       "runtime_minutes": 161,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Drama",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -5048,10 +4964,10 @@
         "worldwide": 859208836
       },
       "bom_meta": {
-        "earliest_release_date": "Fri Nov 4, 2022 (Iceland)"
+        "earliest_release_date": "Fri Nov 4, 2022"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 52.82,
@@ -5113,10 +5029,10 @@
         "worldwide": 476071180
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Feb 15, 2023 (APAC, EMEA)"
+        "earliest_release_date": "Wed Feb 15, 2023 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5184,7 +5100,7 @@
         "earliest_release_date": "Wed Mar 15, 2023 (APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5252,7 +5168,7 @@
         "earliest_release_date": "Thu Apr 13, 2023 (Italy)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "metrics": {
         "pct_domestic": 42.46,
@@ -5317,7 +5233,7 @@
         "earliest_release_date": "Wed Jun 14, 2023 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5357,15 +5273,12 @@
       },
       "budget": 104000000,
       "runtime_minutes": 127,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -5380,10 +5293,10 @@
         "worldwide": 130788072
       },
       "bom_meta": {
-        "earliest_release_date": "Wed Aug 16, 2023 (APAC, EMEA)"
+        "earliest_release_date": "Wed Aug 16, 2023"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5447,7 +5360,7 @@
         "earliest_release_date": "Wed Nov 8, 2023 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5513,7 +5426,7 @@
         "earliest_release_date": "Wed Dec 20, 2023 (9 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5553,7 +5466,7 @@
       },
       "budget": 80000000,
       "runtime_minutes": 116,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Columbia Pictures",
       "genres": [
         "Action",
@@ -5571,7 +5484,7 @@
         "earliest_release_date": "Wed Feb 14, 2024 (7 areas)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5611,15 +5524,12 @@
       },
       "budget": 429000000,
       "runtime_minutes": 128,
-      "mpaa": null,
+      "mpaa": "R",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Comedy",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -5634,10 +5544,10 @@
         "worldwide": 1338073645
       },
       "bom_meta": {
-        "earliest_release_date": "Thu Jul 18, 2024 (Slovakia)"
+        "earliest_release_date": "Thu Jul 18, 2024"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5677,7 +5587,7 @@
       },
       "budget": 190000000,
       "runtime_minutes": 138,
-      "mpaa": null,
+      "mpaa": "R",
       "distributor": "Warner Bros.",
       "genres": [
         "Drama",
@@ -5697,7 +5607,7 @@
         "earliest_release_date": "Tue Oct 1, 2024 (South Korea)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5761,7 +5671,7 @@
         "earliest_release_date": "Wed Oct 23, 2024 (APAC, China)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5801,15 +5711,12 @@
       },
       "budget": 110000000,
       "runtime_minutes": 127,
-      "mpaa": null,
+      "mpaa": "R",
       "distributor": "Sony Pictures Releasing",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi",
-        "&middot;",
         "Thriller"
       ],
       "scores": {
@@ -5820,10 +5727,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Dec 11, 2024 (Mexico)"
+        "earliest_release_date": "Wed Dec 11, 2024"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5887,7 +5794,7 @@
         "earliest_release_date": "Wed Feb 12, 2025 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": null,
       "budget_estimated": true,
       "metrics": {
@@ -5927,7 +5834,7 @@
       },
       "budget": 180000000,
       "runtime_minutes": 127,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Walt Disney Studios Motion Pictures",
       "genres": [
         "Action",
@@ -5953,7 +5860,7 @@
         "earliest_release_date": "Wed Jan 1, 2025 (Portugal)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -5993,7 +5900,7 @@
       },
       "budget": 225000000,
       "runtime_minutes": 129,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Action",
@@ -6013,7 +5920,7 @@
         "earliest_release_date": "Wed Jul 9, 2025 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "metrics": {
         "pct_domestic": 57.25,
@@ -6072,7 +5979,7 @@
         "earliest_release_date": "Wed Jul 23, 2025 (EMEA, APAC)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -6112,13 +6019,11 @@
       },
       "budget": 170000000,
       "runtime_minutes": 108,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Warner Bros.",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure",
-        "&middot;",
         "Sci-Fi"
       ],
       "scores": {
@@ -6129,10 +6034,10 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Jun 24, 2026 (APAC)"
+        "earliest_release_date": "Wed Jun 24, 2026"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
@@ -6158,25 +6063,24 @@
         "url": "https://www.boxofficemojo.com/title/tt22084616/"
       },
       "box_office": {
-        "domestic": 964083404,
-        "international": 1569000000,
-        "worldwide": 2533083404,
+        "domestic": 967333936,
+        "international": 1572580865,
+        "worldwide": 2539914801,
         "opening_weekend_domestic": 360091572,
         "widest_release_theaters": null,
-        "is_final": false
+        "is_final": true
       },
       "box_office_real_2025": {
-        "domestic": 964083404,
-        "international": 1569000000,
-        "worldwide": 2533083404
+        "domestic": 967333936,
+        "international": 1572580865,
+        "worldwide": 2539914801
       },
       "budget": 225000000,
       "runtime_minutes": 145,
-      "mpaa": null,
+      "mpaa": "PG-13",
       "distributor": "Sony Pictures Releasing",
       "genres": [
         "Action",
-        "&middot;",
         "Adventure"
       ],
       "scores": {
@@ -6187,20 +6091,20 @@
       },
       "sheet": null,
       "bom_meta": {
-        "earliest_release_date": "Wed Jul 29, 2026 (6 areas)"
+        "earliest_release_date": "Wed Jul 29, 2026"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
-        "pct_domestic": 38.06,
-        "pct_international": 61.94,
-        "domestic_multiplier": 2.68,
-        "opening_share_worldwide": 14.22,
-        "roi_worldwide": 11.26,
+        "pct_domestic": 38.09,
+        "pct_international": 61.91,
+        "domestic_multiplier": 2.69,
+        "opening_share_worldwide": 14.18,
+        "roi_worldwide": 11.29,
         "breakeven_worldwide": 562500000,
-        "profit_vs_breakeven": 1970583404,
+        "profit_vs_breakeven": 1977414801,
         "profitable": true,
         "budget_real_2025": 225000000
       }
@@ -6216,21 +6120,21 @@
         "url": "https://www.boxofficemojo.com/title/tt34890576/"
       },
       "box_office": {
-        "domestic": 67587653,
-        "international": 68300000,
-        "worldwide": 135887653,
+        "domestic": 67655308,
+        "international": 70400000,
+        "worldwide": 138055308,
         "opening_weekend_domestic": 24002731,
         "widest_release_theaters": null,
-        "is_final": false
+        "is_final": true
       },
       "box_office_real_2025": {
-        "domestic": 67587653,
-        "international": 68300000,
-        "worldwide": 135887653
+        "domestic": 67655308,
+        "international": 70400000,
+        "worldwide": 138055308
       },
       "budget": 40000000,
       "runtime_minutes": 108,
-      "mpaa": null,
+      "mpaa": "R",
       "distributor": "Warner Bros.",
       "genres": [
         "Horror",
@@ -6250,17 +6154,17 @@
         "earliest_release_date": "Wed Oct 21, 2026 (APAC, EMEA)"
       },
       "verified": true,
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-14",
       "notes": "Added beyond the legacy Tableau sheet.",
       "budget_estimated": true,
       "metrics": {
-        "pct_domestic": 49.74,
-        "pct_international": 50.26,
+        "pct_domestic": 49.01,
+        "pct_international": 50.99,
         "domestic_multiplier": 2.82,
-        "opening_share_worldwide": 17.66,
-        "roi_worldwide": 3.4,
+        "opening_share_worldwide": 17.39,
+        "roi_worldwide": 3.45,
         "breakeven_worldwide": 100000000,
-        "profit_vs_breakeven": 35887653,
+        "profit_vs_breakeven": 38055308,
         "profitable": true,
         "budget_real_2025": 40000000
       }
