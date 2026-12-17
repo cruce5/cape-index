@@ -473,6 +473,8 @@
      resizes all of them at once - CSS beats the attribute. Keep it above the media
      query so the mobile block can override it. */
   svg text:not([class]) { font-size: var(--lbl, 16px); }
+  .tmT { font-family: "IBM Plex Sans", system-ui, sans-serif; font-weight: 600; pointer-events: none; }
+  .tmG { font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 500; pointer-events: none; }
   @media (max-width: 640px) {
     /* was 11px + a JS +2 bump applied per node on every render; same result, no recalcs */
     .lbl { font-size: var(--lbl, 13px); }
@@ -972,7 +974,7 @@
         <div class="note"><div class="nlabel">Design note</div><dl>
           <dt>Question</dt><dd>Where is the money concentrated across all 92 films at once?</dd>
           <dt>Why this form</dt><dd>A treemap fits every film on one screen with area doing the work. A 92-row bar chart would need a long scroll and lose the sense of proportion. It&rsquo;s built for &ldquo;a few things are huge, most are not.&rdquo;</dd>
-          <dt>Choices here</dt><dd>Squarified layout keeps rectangles near square so their areas stay comparable. A label appears only where it fits with padding, a clipped title is worse than none. Color is universe identity, never a value ramp.</dd>
+          <dt>Choices here</dt><dd>Squarified layout keeps rectangles near square so their areas stay comparable. The name comes first and the gross second: it wraps, shrinks to 10px, then drops to the short title before it gives up, because a clipped title is worse than none. Color is universe identity, never a value ramp.</dd>
           <dt>Watch for</dt><dd>People judge area badly, long thin rectangles especially. Use it for the gestalt; use the tooltip or the table for the exact number.</dd>
         </dl></div>
       </div>
@@ -1643,7 +1645,7 @@
           <dd>On a linear dollar axis, the connector length would be <em>dollars added after opening weekend</em>, which flatters big films. On a log axis the pixel length equals the multiplier, which is the thing being ranked.</dd>
 
           <dt>The treemap is a compromise, and says so</dt>
-          <dd>People judge area badly, and long thin rectangles worst of all. It stays because it delivers the &ldquo;wall of green&rdquo; in one glance. But a clipped title reads as a mistake, so a film&rsquo;s name appears only when it fits the cell uncut; otherwise you get the gross and the tooltip.</dd>
+          <dd>People judge area badly, and long thin rectangles worst of all. It stays because it delivers the &ldquo;wall of green&rdquo; in one glance. A clipped title reads as a mistake, so a name wraps and shrinks to fit its tile but is never cut. The smallest tiles stay blank and leave it to the tooltip.</dd>
 
           <dt>The budget line admits its weak spots</dt>
           <dd>Years with fewer than four films in their window are left out of the line entirely rather than drawn thin, so it starts where the data can carry a median instead of where the axis starts. The band is the middle 50% of budgets, which says &ldquo;spread&rdquo; without implying a confidence interval.</dd>
@@ -2347,47 +2349,94 @@
     }
     return out;
   }
+  var TM_W = 0, TM_CTX = null;
+  function tmWidth(str, size, mono) {
+    if (!TM_CTX) TM_CTX = document.createElement("canvas").getContext("2d");
+    TM_CTX.font = (mono ? "500" : "600") + ' 100px ' + (mono ? '"IBM Plex Mono", ui-monospace, monospace' : '"IBM Plex Sans", system-ui, sans-serif');
+    return TM_CTX.measureText(str).width / 100 * size * 1.03;
+  }
+  // greedy wrap; a hyphenated name may also break after its hyphen. null if any one word is too wide
+  function tmWrap(str, size, room, loose) {
+    // a trailing installment number stays with the word before it ("Man 3", not a lone "3"),
+    // unless at the smallest size that is the only way the name fits at all
+    var bits = (loose ? str : str.replace(/ (\d+)$/, "\u00a0$1")).replace(/-/g, "-\u0000").split(/[ \u0000]/), lines = [], cur = "";
+    for (var i = 0; i < bits.length; i++) {
+      var b = bits[i];
+      if (tmWidth(b, size) > room) return null;
+      var next = cur ? cur + (/-$/.test(cur) ? "" : " ") + b : b;
+      if (cur && tmWidth(next, size) > room) { lines.push(cur); cur = b; } else cur = next;
+    }
+    return lines.concat(cur);
+  }
+  // sizes are screen pixels, divided by pxu into chart units
+  // the long titles with no colon to cut at: what people call them, used only when nothing longer fits
+  var TM_SHORT = {
+    "Guardians of the Galaxy": "Guardians",
+    "Guardians of the Galaxy Vol. 2": "Guardians 2",
+    "Guardians of the Galaxy Vol. 3": "Guardians 3",
+    "Doctor Strange in the Multiverse of Madness": "Multiverse of Madness",
+    "Shang-Chi and the Legend of the Ten Rings": "Shang-Chi",
+    "Aquaman and the Lost Kingdom": "Lost Kingdom"
+  };
+  function tmLabel(f, w, h, pxu) {
+    return tmFit(f, w, h, pxu, shortT(f.t) === f.t ? [f.t] : [f.t, shortT(f.t)]) ||
+      (TM_SHORT[f.t] ? tmFit(f, w, h, pxu, [TM_SHORT[f.t]]) : null);
+  }
+  function tmFit(f, w, h, pxu, names) {
+    var gross = usd(val(f, "ww"));
+    var tagS = " \u00b7 " + uLabel(keyOf(f.u));
+    for (var withG = 1; withG >= 0; withG--) {
+      for (var px = 16; px >= 10; px--) {
+        var size = px / pxu, pad = Math.min(7, Math.max(3, w * 0.06)) , lh = size * 1.14, gs = Math.max(10, px - 2) / pxu, gh = gs * 1.2;
+        var room = w - pad * 2;
+        if (withG && tmWidth(gross, gs, true) > room) continue;
+        for (var k = 0; k < names.length; k++) {
+          var lines = tmWrap(names[k], size, room) || (px === 10 && tmWrap(names[k], size, room, true));
+          if (!lines) continue;
+          var used = pad * 2 + lines.length * lh + (withG ? gh : 0);
+          if (used > h) continue;
+          var tag = !!withG && tmWidth(gross + tagS, gs, true) <= room;
+          var lastW = withG ? tmWidth(gross, gs, true) : tmWidth(lines[lines.length - 1], size);
+          // would the last line run under the corner glyph?
+          var tight = used > h - 10 && pad + lastW > w - 14;
+          if (tight && !tag && !brandLens()) continue;
+          return { lines: lines, size: size, lh: lh, gs: gs, gh: gh, pad: pad, gross: withG ? gross : "", tag: tag, tight: tight };
+        }
+      }
+    }
+    return null;
+  }
   function renderTreemap() {
     var mob = isMobile();
-    var W = mob ? MW : 1000, H = mob ? 620 : 560;
+    var W = mob ? MW : 1000, H = mob ? 720 : 620;
+    var host = document.getElementById("chart-treemap");
+    TM_W = host.clientWidth;
+    var pxu = TM_W ? TM_W / W : 1; // screen pixels per chart unit; redrawn by fitLabels if it was hidden
     var af = activeFilms().slice().sort(function (a, b) { return val(b, "ww") - val(a, "ww"); });
     var items = af.map(function (f) { return { value: val(f, "ww"), f: f }; });
     var cells = squarify(items, 0, 0, W, H);
     var rects = cells.map(function (c) {
       var f = c.d.f, col = "var(" + hueVar(f.u) + ")";
-      var big = c.w > 78 && c.h > 40;
-      var med = c.w > 54 && c.h > 26;
-      var label = "";
       // the cyan (DCU) and yellow (SSU) fills are light - dark ink + light halo reads on those;
       // the Elseworlds gray is light in dark mode only, dark in light mode
       // label ink is whichever of dark or white contrasts better with this cell's actual fill, read
       // from the live token so it follows the theme; white on the MCU green was only 3:1 in dark mode
       var lightFill = cellWantsDarkInk(hueVar(f.u), 0.88);
       var ink = lightFill ? "#12151b" : "#fff", ink2 = lightFill ? "rgba(18,21,27,0.9)" : "#fff";
-      var halo = ' paint-order="stroke" stroke="' + (lightFill ? "rgba(255,255,255,0.6)" : "rgba(0,0,0,0.5)") + '" stroke-width="3.5" stroke-linejoin="round"';
-      // the universe rides on the gross line wherever it fits: this is the one chart with no
-      // shape channel and no row name, so without it identity was hue alone
-      var tag = " · " + uLabel(keyOf(f.u));
-      // Real width, not a character count against a constant. Every treemap label is classless,
-      // so the svg text:not([class]) rule (and fitLabels) renders it at lblSize() units, ~16, not
-      // the 10-12 in its attribute. 6.6 units per char was the advance of 11px mono; at 16 it is
-      // 9.6, so the old test approved strings 45% wider than it measured and "$1.52B · MC" ran
-      // into the next cell. Plex Mono advances 0.6em, Plex Sans about 0.56; 6 units of slack
-      // covers the halo stroke.
-      var u = lblSize();
-      var fits = function (s, x, em) { return s.length * (em || 0.6) * u <= c.w - x - 6; };
-      var grossLine = usd(val(f, "ww")) + (fits(usd(val(f, "ww")) + tag, 16) ? tag : "");
-      // a clipped title reads as a mistake, so only show the name when it fits the cell uncut, else just the gross
-      var titleFits = big && fits(f.t, 16, 0.56);
-      if (titleFits) {
-        label = '<text x="' + (c.x + 8) + '" y="' + (c.y + 18) + '" fill="' + ink + '"' + halo + ' font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" font-weight="600" style="pointer-events:none">' + esc(f.t) + '</text>' +
-          '<text x="' + (c.x + 8) + '" y="' + (c.y + 34) + '" fill="' + ink2 + '"' + halo + ' font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" style="pointer-events:none">' + grossLine + "</text>";
-      } else if (big || med) {
-        label = '<text x="' + (c.x + (big ? 8 : 6)) + '" y="' + (c.y + 15) + '" fill="' + ink + '"' + halo + ' font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" style="pointer-events:none">' + grossLine + "</text>";
+      var halo = ' paint-order="stroke" stroke="' + (lightFill ? "rgba(255,255,255,0.6)" : "rgba(0,0,0,0.5)") + '" stroke-linejoin="round"';
+      // Name first, gross second. The name wraps on words and steps down from 16px to 10px to fit
+      // the tile; the full title is tried before the short one at each size. Nothing is ever cut.
+      var lab = tmLabel(f, c.w, c.h, pxu), label = "", uni = uLabel(keyOf(f.u));
+      if (lab) {
+        var hw = ' stroke-width="' + (lab.size * 0.13).toFixed(2) + '"', ty = c.y + lab.pad;
+        label = lab.lines.map(function (ln) {
+          ty += lab.lh;
+          return '<text class="tmT" x="' + (c.x + lab.pad) + '" y="' + (ty - lab.lh * 0.22).toFixed(1) + '" fill="' + ink + '"' + halo + hw + ' style="font-size:' + lab.size.toFixed(2) + 'px">' + esc(ln) + "</text>";
+        }).join("");
+        if (lab.gross) label += '<text class="tmG" x="' + (c.x + lab.pad) + '" y="' + (ty + lab.gh * 0.78).toFixed(1) + '" fill="' + ink2 + '"' + halo + hw + ' style="font-size:' + lab.gs.toFixed(2) + 'px">' + lab.gross + (lab.tag ? " \u00b7 " + uni : "") + "</text>";
       }
       // where the text tag has no room, a corner glyph carries the universe instead
-      var tagShown = label && grossLine.indexOf(tag) > -1;
-      var corner = !brandLens() && !tagShown && c.w >= 14 && c.h >= (label ? 34 : 14)
+      var corner = !brandLens() && !(lab && lab.tag) && c.w >= 14 && c.h >= 14 && !(lab && lab.tight)
         ? shapeGlyph(c.x + c.w - 8, c.y + c.h - 8, f.u, 3, ink, ' fill-opacity="0.9"') : "";
       return '<g class="tmCell" data-i="' + FILMS.indexOf(f) + '">' +
         '<rect x="' + (c.x + 1) + '" y="' + (c.y + 1) + '" width="' + Math.max(0, c.w - 2) + '" height="' + Math.max(0, c.h - 2) + '" fill="' + col + '" fill-opacity="0.88" rx="2"/>' +
@@ -2500,6 +2549,9 @@
       svg.style.setProperty("--lbl", units.toFixed(2) + "px");
       if (first) { LBL_UNITS = units; first = false; }
     });
+    // the treemap wraps its names to the tile in real pixels, so a new width means a new wrap
+    var tm = document.getElementById("chart-treemap"), tw = tm && tm.clientWidth;
+    if (tw && TM_W !== undefined && Math.abs(tw - TM_W) > 8) { renderTreemap(); applySpotlight(); }
   }
   // what the labelPlacer must assume a label measures, in the chart's own units: the value the
   // last fit produced (every desktop chart shares W=1000 and a card width, so one number serves)
@@ -4731,6 +4783,8 @@
   if (!goToHash({ scroll: false })) setTab("act1", { push: false });
   renderAll();
   booted = true;
+  // names are measured to fit their tiles, so measure again once the real fonts have arrived
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { renderTreemap(); applySpotlight(); });
   // taps that landed before this script finished were queued by the head script (see the
   // comment above it); the handlers exist now, so replay them in the order they happened
   if (window.__preboot) { var pb = window.__preboot; window.__preboot = null; pb.off(); pb.q.forEach(function (el) { el.click(); }); }
