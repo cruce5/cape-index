@@ -972,8 +972,8 @@
         <button class="minibtn" data-table="treemap" aria-pressed="false" style="margin-top:12px">Show data</button>
         <div id="table-treemap" hidden></div>
         <div class="note"><div class="nlabel">Design note</div><dl>
-          <dt>Question</dt><dd>Where is the money concentrated across all 92 films at once?</dd>
-          <dt>Why this form</dt><dd>A treemap fits every film on one screen with area doing the work. A 92-row bar chart would need a long scroll and lose the sense of proportion. It&rsquo;s built for &ldquo;a few things are huge, most are not.&rdquo;</dd>
+          <dt>Question</dt><dd>Where is the money concentrated across all 93 films at once?</dd>
+          <dt>Why this form</dt><dd>A treemap fits every film on one screen with area doing the work. A 93-row bar chart would need a long scroll and lose the sense of proportion. It&rsquo;s built for &ldquo;a few things are huge, most are not.&rdquo;</dd>
           <dt>Choices here</dt><dd>Squarified layout keeps rectangles near square so their areas stay comparable. The name comes first and the gross second: it wraps, shrinks to 10px, then drops to the short title before it gives up, because a clipped title is worse than none. Color is universe identity, never a value ramp.</dd>
           <dt>Watch for</dt><dd>People judge area badly, long thin rectangles especially. Use it for the gestalt; use the tooltip or the table for the exact number.</dd>
         </dl></div>
@@ -1173,7 +1173,7 @@
         <div id="table-split" hidden></div>
         <div class="note"><div class="nlabel">Design note</div><dl>
           <dt>Question</dt><dd>For each film, how much of the gross came from North America versus everywhere else?</dd>
-          <dt>Why this form</dt><dd>Part-to-whole, one film per row. A pie per film would be 92 pies; a stacked bar per row shows the split and lets you scan the whole list.</dd>
+          <dt>Why this form</dt><dd>Part-to-whole, one film per row. A pie per film would be 93 pies; a stacked bar per row shows the split and lets you scan the whole list.</dd>
           <dt>Choices here</dt><dd>Domestic is the solid bar, overseas the same color at low opacity, one hue keeps the universe identity while the fill separates the two parts. Two sort orders: by total gross, or normalized so you compare shares directly.</dd>
           <dt>Watch for</dt><dd>&ldquo;Overseas&rdquo; lumps very different markets together. China alone swings some of these films by ten points.</dd>
         </dl></div>
@@ -1200,7 +1200,7 @@
         <div class="note"><div class="nlabel">Design note</div><dl>
           <dt>Question</dt><dd>Which characters recur, and how connected is each universe&rsquo;s filmography?</dd>
           <dt>Why this form</dt><dd>A presence grid, character &times; film, is the honest way to show set membership across many items. Density and gaps do the talking; no summary stat captures &ldquo;the roster hangs together&rdquo; as directly.</dd>
-          <dt>Choices here</dt><dd><span id="n-roster-rows">Rows are every character in six or more films, 23 of them, ordered by appearance count (ties alphabetical).</span> A character takes the color of the universe they appear in most; on a tie, the one they appeared in first, which is why Batman wears Elseworlds gray. Columns are all 92 films in release order, with year ticks. A recast is one character (Hulk = Norton then Ruffalo); a passed-on mantle is not (Sam Wilson&rsquo;s Falcon and his Captain America are separate rows, as are Natasha&rsquo;s and Yelena&rsquo;s Black Widow).</dd>
+          <dt>Choices here</dt><dd><span id="n-roster-rows">Rows are every character in six or more films, 23 of them, ordered by appearance count (ties alphabetical).</span> A character takes the color of the universe they appear in most; on a tie, the one they appeared in first, which is why Batman wears Elseworlds gray. Columns are all 93 films in release order, with year ticks. A recast is one character (Hulk = Norton then Ruffalo); a passed-on mantle is not (Sam Wilson&rsquo;s Falcon and his Captain America are separate rows, as are Natasha&rsquo;s and Yelena&rsquo;s Black Widow).</dd>
           <dt>Watch for</dt><dd>&ldquo;Codenamed&rdquo; is a judgment call. A single-name character counts when they fight, on either side: Wong, Gamora, Okoye. Plain-name roles who advise or stand by are out even when central: Nick Fury, Pepper Potts, Alfred. A few named antagonists (Lex Luthor, Zod, Amanda Waller) are admitted by hand. A character counts under a codename only from the film they take it up: Thaddeus Ross is five films of General Ross and one of Red Hulk, so he shows here once. Cast lists are from Wikipedia and skew to billed roles. A cameo counts if the character speaks or slays a bunch: Wolverine&rsquo;s one line in <em>First Class</em> does; the X-Men behind a door in <em>Deadpool 2</em> don&rsquo;t. The parser drops whatever Wikipedia calls a cameo, so the qualifying ones are put back by hand.</dd>
         </dl></div>
       </div>
@@ -1255,7 +1255,7 @@
       <div class="view-head">
         <span class="num">§ 12 &nbsp;/&nbsp; ANTI-PATTERNS</span>
         <h3>Every chart down here is accurate. Not one of them earns its place</h3>
-        <p class="dek">Eight charts, built from the same 92 films as everything above. Each one is quick to make, easy on the eyes, and quietly useless. They always use every film, nominal dollars and the six-universe palette; nothing in the control bar reaches them.</p>
+        <p class="dek">Eight charts, built from the same 93 films as everything above. Each one is quick to make, easy on the eyes, and quietly useless. They always use every film, nominal dollars and the six-universe palette; nothing in the control bar reaches them.</p>
         <div class="legend" id="ap-leg" style="margin-top:14px"></div>
       </div>
 
@@ -1371,7 +1371,7 @@
     <div class="wrap">
       <div class="view-head">
         <span class="num">§ 13 &nbsp;/&nbsp; THE LEDGER</span>
-        <h3>Every chart above reduces to fourteen columns and 92 rows</h3>
+        <h3>Every chart above reduces to fourteen columns and 93 rows</h3>
         <p class="dek">Every film and every field behind the charts above. Click a column header to sort. Mult. is domestic gross &divide; opening weekend: how long a film kept selling. ROI is worldwide gross &divide; production budget. Small tags: <span class="estflag">filed</span> is a budget from a studio filing, net of rebates; <span class="estflag">est.</span> is a reported estimate; <span class="estflag">thru Sun</span> means the film opened midweek and its opening is counted through the first Sunday; <span class="estflag">orig. run</span> means the original run, before a recut or re-release.</p>
         <p class="smallprint" id="smallprint"></p>
       </div>
@@ -1397,7 +1397,7 @@
     <div class="wrap">
       <div class="view-head">
         <span class="num">§ 14 &nbsp;/&nbsp; METHOD</span>
-        <h3>One rule picks the 92 films; break-even is a guess at 2.5&times; the budget</h3>
+        <h3>One rule picks the 93 films; break-even is a guess at 2.5&times; the budget</h3>
       </div>
       <div class="two-col">
         <div class="card">
@@ -1434,7 +1434,7 @@
       <div class="card">
         <h4 class="card-title">The brief</h4>
         <p>It started as a maintenance job. Verify a Tableau Public workbook, <em>Marvel / DC Box Office</em>, against Box Office Mojo: 50 films, six columns, movie / date / franchise / domestic / international / total. Then extend it with the films that had come out since, and rebuild the seven-tab Tableau suite as one self-contained dark-first HTML page.</p>
-        <p>It ended at <b>92 films across six universes</b>, well over a hundred follow-ups, a scope rule that took three tries, and a cast scraper that turned out to be lying.</p>
+        <p>It ended at <b>93 films across six universes</b>, well over a hundred follow-ups, a scope rule that took three tries, and a cast scraper that turned out to be lying.</p>
       </div>
 
       <div class="card">
